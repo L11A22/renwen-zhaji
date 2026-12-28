@@ -4,6 +4,15 @@
  "generated": "2026-12-28",
  "articles": [
   {
+   "slug": "mean-vs-median",
+   "title": "平均数与中位数：两个数之间站着谁",
+   "author": "辨微",
+   "date": "2026.12.28",
+   "cat": "社会学",
+   "series": "名与实",
+   "url": "https://renwenzhaji.cn/mean-vs-median.html"
+  },
+  {
    "slug": "residence-permit",
    "title": "居住证：一张纸能换到多少东西",
    "author": "洛安",
@@ -590,6 +599,86 @@
   }
  ],
  "citations": [
+  {
+   "article_slug": "mean-vs-median",
+   "article_title": "平均数与中位数：两个数之间站着谁",
+   "no": 1,
+   "text": "〔1〕国家统计局. 中华人民共和国2025年国民经济和社会发展统计公报[R/OL]. 2026-02-28. https://www.stats.gov.cn/sj/zxfb/202602/t20260228_1962662.html.",
+   "doi": "",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202602/t20260228_1962662.html"
+  },
+  {
+   "article_slug": "mean-vs-median",
+   "article_title": "平均数与中位数：两个数之间站着谁",
+   "no": 2,
+   "text": "〔2〕国家统计局. 2023年居民收入和消费支出情况[EB/OL]. 2024-01-17. https://www.stats.gov.cn/sj/zxfb/202401/t20240116_1946622.html.",
+   "doi": "",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202401/t20240116_1946622.html"
+  },
+  {
+   "article_slug": "mean-vs-median",
+   "article_title": "平均数与中位数：两个数之间站着谁",
+   "no": 3,
+   "text": "〔3〕国家统计局. 2024年居民收入和消费支出情况[EB/OL]. 2025-01-17. https://www.stats.gov.cn/sj/zxfb/202501/t20250117_1958325.html.",
+   "doi": "",
+   "url": "https://www.stats.gov.cn/sj/zxfb/202501/t20250117_1958325.html"
+  },
+  {
+   "article_slug": "mean-vs-median",
+   "article_title": "平均数与中位数：两个数之间站着谁",
+   "no": 4,
+   "text": "〔4〕国家统计局. 2025年居民收入和消费支出情况[EB/OL]. 2026-01-19. https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202601/t20260119_1962321.html.",
+   "doi": "",
+   "url": "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202601/t20260119_1962321.html"
+  },
+  {
+   "article_slug": "mean-vs-median",
+   "article_title": "平均数与中位数：两个数之间站着谁",
+   "no": 5,
+   "text": "〔5〕国家统计局. 什么是平均工资[EB/OL]. 2025-02-28. https://www.stats.gov.cn/zs/tjws/tjzb/202301/t20230101_1903795.html.",
+   "doi": "",
+   "url": "https://www.stats.gov.cn/zs/tjws/tjzb/202301/t20230101_1903795.html"
+  },
+  {
+   "article_slug": "mean-vs-median",
+   "article_title": "平均数与中位数：两个数之间站着谁",
+   "no": 6,
+   "text": "〔6〕国家统计局. 咨询公开：全国居民五等份收入分组的分组标准[EB/OL]. 2019-11-18. https://www.stats.gov.cn/hd/lyzx/zxgk/202405/t20240524_1953456.html.",
+   "doi": "",
+   "url": "https://www.stats.gov.cn/hd/lyzx/zxgk/202405/t20240524_1953456.html"
+  },
+  {
+   "article_slug": "mean-vs-median",
+   "article_title": "平均数与中位数：两个数之间站着谁",
+   "no": 7,
+   "text": "〔7〕国家统计局. 2025年城镇单位就业人员年平均工资情况[EB/OL]. 2026-05-15. https://www.stats.gov.cn/sj/zxfbhjd/202605/t20260515_1963707.html.",
+   "doi": "",
+   "url": "https://www.stats.gov.cn/sj/zxfbhjd/202605/t20260515_1963707.html"
+  },
+  {
+   "article_slug": "mean-vs-median",
+   "article_title": "平均数与中位数：两个数之间站着谁",
+   "no": 8,
+   "text": "〔8〕人力资源社会保障部. 企业薪酬调查信息（2024年）[EB/OL]. 2025-06-27. https://www.mohrss.gov.cn/SYrlzyhshbzb/laodongguanxi_/fwyd/202506/t20250627_544623.html.",
+   "doi": "",
+   "url": "https://www.mohrss.gov.cn/SYrlzyhshbzb/laodongguanxi_/fwyd/202506/t20250627_544623.html"
+  },
+  {
+   "article_slug": "mean-vs-median",
+   "article_title": "平均数与中位数：两个数之间站着谁",
+   "no": 9,
+   "text": "〔9〕最高人民法院. 关于修改《最高人民法院关于审理人身损害赔偿案件适用法律若干问题的解释》的决定（法释〔2022〕14号）[Z]. 2022-04-24. https://www.court.gov.cn/zixun/xiangqing/357071.html.",
+   "doi": "",
+   "url": "https://www.court.gov.cn/zixun/xiangqing/357071.html"
+  },
+  {
+   "article_slug": "mean-vs-median",
+   "article_title": "平均数与中位数：两个数之间站着谁",
+   "no": 10,
+   "text": "〔10〕民政部, 国家发展改革委, 财政部, 国家统计局. 关于进一步做好最低生活保障标准确定调整工作的指导意见（民发〔2024〕16号）[Z]. 2024-03-21. https://www.gov.cn/zhengce/zhengceku/202403/content_7007237.htm.",
+   "doi": "",
+   "url": "https://www.gov.cn/zhengce/zhengceku/202403/content_7007237.htm"
+  },
   {
    "article_slug": "residence-permit",
    "article_title": "居住证：一张纸能换到多少东西",
