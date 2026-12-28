@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#FAFBFC"/>
+  <rect x="36" y="36" width="1528" height="828" fill="none" stroke="#E6E9ED" stroke-width="1.5"/>
+  <text x="96" y="118" font-family="Georgia, 'Times New Roman', serif" font-size="23" letter-spacing="6" fill="#8F887B">RENWEN ZHAJI · ESSAY 50</text>
+  <g transform="rotate(-3 1440 120)"><rect x="1404" y="82" width="84" height="84" rx="8" fill="#A8402A"/><text x="1446" y="143" font-family="Kaiti SC, STKaiti, Noto Serif CJK SC, SimSun, serif" font-size="50" fill="#FFFFFF" text-anchor="middle">札</text></g>
+
+  <text x="150" y="310" font-family="Georgia, 'Times New Roman', serif" font-size="62" fill="#1F1B16">Measurement Validity</text>
+  <text x="150" y="372" font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#6B655C" font-style="italic">What Does a Questionnaire Actually Measure?</text>
+
+  <g>
+    <circle cx="1140" cy="545" r="240" fill="none" stroke="#E6E9ED" stroke-width="1.5"/>
+    <circle cx="1140" cy="545" r="160" fill="none" stroke="#E6E9ED" stroke-width="1.5"/>
+    <circle cx="1140" cy="545" r="86" fill="none" stroke="#E6E9ED" stroke-width="1.5"/>
+    <circle cx="1140" cy="545" r="5" fill="#2E4A68"/>
+    <line x1="840" y1="545" x2="890" y2="545" stroke="#E6E9ED" stroke-width="1"/>
+    <line x1="1390" y1="545" x2="1440" y2="545" stroke="#E6E9ED" stroke-width="1"/>
+    <line x1="1140" y1="795" x2="1140" y2="725" stroke="#E6E9ED" stroke-width="1"/>
+    
+  </g>
+
+  <text x="150" y="822" font-family="Georgia, 'Times New Roman', serif" font-size="20" fill="#8F887B" letter-spacing="3"></text>
+</svg>

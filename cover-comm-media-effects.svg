@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#FAFBFC"/>
+  <rect x="36" y="36" width="1528" height="828" fill="none" stroke="#E6E9ED" stroke-width="1.5"/>
+  <text x="96" y="118" font-family="Kaiti SC, STKaiti, SimSun, serif" font-size="24" letter-spacing="8" fill="#8F887B">人文札记·第 14 篇</text>
+  <g transform="rotate(-3 1478 128)"><rect x="1436" y="86" width="84" height="84" rx="8" fill="#A8402A"/><text x="1478" y="147" font-family="Kaiti SC, STKaiti, SimSun, serif" font-size="50" fill="#FFFFFF" text-anchor="middle">札</text></g>
+  <text x="1436" y="800" font-family="Georgia, serif" font-size="230" fill="#2E4A68" opacity="0.07" text-anchor="end">14</text>
+  <text font-family="Kaiti SC, STKaiti, SimSun, serif" font-size="78" fill="#1F1B16"><tspan x="96" y="284">被限制的强力</tspan></text>
+  <text font-family="Kaiti SC, STKaiti, SimSun, serif" font-size="30" fill="#6B655C"><tspan x="96" y="358">媒介效果研究的三次转向</tspan></text>
+  <g><line x1="830" y1="700" x2="1300" y2="700" stroke="#2E4A68" stroke-width="1" opacity="0.25"/><path d="M 830 500 C 910 490 920 660 990 670 C 1070 680 1080 580 1300 510" fill="none" stroke="#A8402A" stroke-width="4" stroke-linecap="round" opacity="0.9"/></g>
+  <text x="150" y="822" font-family="Kaiti SC, STKaiti, SimSun, serif" font-size="22" fill="#8F887B" letter-spacing="2">制度与身份</text>
+</svg>

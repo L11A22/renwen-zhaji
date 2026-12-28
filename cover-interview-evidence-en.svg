@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#FAFBFC"/>
+  <rect x="36" y="36" width="1528" height="828" fill="none" stroke="#E6E9ED" stroke-width="1.5"/>
+  <text x="96" y="118" font-family="Georgia, 'Times New Roman', serif" font-size="23" letter-spacing="6" fill="#8F887B">RENWEN ZHAJI · ESSAY 60</text>
+  <g transform="rotate(-3 1440 120)"><rect x="1404" y="82" width="84" height="84" rx="8" fill="#A8402A"/><text x="1446" y="143" font-family="Kaiti SC, STKaiti, Noto Serif CJK SC, SimSun, serif" font-size="50" fill="#FFFFFF" text-anchor="middle">札</text></g>
+
+  <text x="150" y="310" font-family="Georgia, 'Times New Roman', serif" font-size="44" fill="#1F1B16">What Can Interviews Prove? Three Gates of Oral Evidence</text>
+  <text x="150" y="372" font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#6B655C" font-style="italic"></text>
+
+  <g>
+    <path d="M 840 400 L 930 470 L 1010 430 L 1100 560 L 1190 520 L 1280 660 L 1370 610" fill="none" stroke="#2E4A68" stroke-width="2" opacity="0.7"/>
+    <circle cx="840" cy="400" r="4" fill="#2E4A68"/>
+    <circle cx="930" cy="470" r="4" fill="#2E4A68"/>
+    <circle cx="1010" cy="430" r="4" fill="#2E4A68"/>
+    <circle cx="1100" cy="560" r="4" fill="#2E4A68"/>
+    <circle cx="1190" cy="520" r="4" fill="#2E4A68"/>
+    <circle cx="1280" cy="660" r="4" fill="#2E4A68"/>
+    <circle cx="1370" cy="610" r="4" fill="#2E4A68"/>
+    <line x1="840" y1="720" x2="1400" y2="720" stroke="#E6E9ED" stroke-width="1.5"/>
+    
+  </g>
+
+  <text x="150" y="822" font-family="Georgia, 'Times New Roman', serif" font-size="20" fill="#8F887B" letter-spacing="3"></text>
+</svg>

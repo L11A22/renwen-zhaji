@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#FAFBFC"/>
+  <rect x="36" y="36" width="1528" height="828" fill="none" stroke="#E6E9ED" stroke-width="1.5"/>
+  <text x="96" y="118" font-family="Kaiti SC, STKaiti, Noto Serif CJK SC, SimSun, serif" font-size="24" letter-spacing="8" fill="#8F887B">人文札记·第 58 篇</text>
+  <g transform="rotate(-3 1440 120)"><rect x="1404" y="82" width="84" height="84" rx="8" fill="#A8402A"/><text x="1446" y="143" font-family="Kaiti SC, STKaiti, Noto Serif CJK SC, SimSun, serif" font-size="50" fill="#FFFFFF" text-anchor="middle">札</text></g>
+
+  <text x="150" y="310" font-family="Kaiti SC, STKaiti, Noto Serif CJK SC, SimSun, serif" font-size="78" fill="#1F1B16">医保</text>
+  <text x="150" y="372" font-family="Kaiti SC, STKaiti, Noto Serif CJK SC, SimSun, serif" font-size="30" fill="#6B655C">从 95% 里掉下去的人</text>
+
+  <g>
+    <circle cx="850" cy="380" r="4" fill="#2E4A68"/>
+    <circle cx="980" cy="380" r="8" fill="#C9CDD4"/>
+    <circle cx="1110" cy="380" r="4" fill="#2E4A68"/>
+    <circle cx="1240" cy="380" r="8" fill="#C9CDD4"/>
+    <circle cx="1370" cy="380" r="4" fill="#2E4A68"/>
+    <circle cx="850" cy="475" r="8" fill="#C9CDD4"/>
+    <circle cx="980" cy="475" r="4" fill="#2E4A68"/>
+    <circle cx="1110" cy="475" r="8" fill="#C9CDD4"/>
+    <circle cx="1240" cy="475" r="4" fill="#2E4A68"/>
+    <circle cx="1370" cy="475" r="8" fill="#C9CDD4"/>
+    <circle cx="850" cy="570" r="4" fill="#2E4A68"/>
+    <circle cx="980" cy="570" r="8" fill="#C9CDD4"/>
+    <circle cx="1110" cy="570" r="4" fill="#2E4A68"/>
+    <circle cx="1240" cy="570" r="8" fill="#C9CDD4"/>
+    <circle cx="1370" cy="570" r="4" fill="#2E4A68"/>
+    <circle cx="850" cy="665" r="8" fill="#C9CDD4"/>
+    <circle cx="980" cy="665" r="4" fill="#2E4A68"/>
+    <circle cx="1110" cy="665" r="8" fill="#C9CDD4"/>
+    <circle cx="1240" cy="665" r="4" fill="#2E4A68"/>
+    <circle cx="1370" cy="665" r="8" fill="#C9CDD4"/>
+    <circle cx="850" cy="760" r="4" fill="#2E4A68"/>
+    <circle cx="980" cy="760" r="8" fill="#C9CDD4"/>
+    <circle cx="1110" cy="760" r="4" fill="#2E4A68"/>
+    <circle cx="1240" cy="760" r="8" fill="#C9CDD4"/>
+    <circle cx="1370" cy="760" r="4" fill="#2E4A68"/>
+    <text x="1110" y="800" font-family="Kaiti SC, STKaiti, Noto Serif CJK SC, SimSun, serif" font-size="18" fill="#B3AA9C" text-anchor="middle" letter-spacing="1">医保 · 居民医保 · 参保率</text>
+  </g>
+
+  <text x="150" y="822" font-family="Kaiti SC, STKaiti, Noto Serif CJK SC, SimSun, serif" font-size="22" fill="#8F887B" letter-spacing="2">制度与身份</text>
+</svg>

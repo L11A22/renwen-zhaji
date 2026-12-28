@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#FAFBFC"/>
+  <rect x="36" y="36" width="1528" height="828" fill="none" stroke="#E6E9ED" stroke-width="1.5"/>
+  <text x="96" y="118" font-family="Kaiti SC, STKaiti, SimSun, serif" font-size="24" letter-spacing="8" fill="#8F887B">人文札记·第 12 篇</text>
+  <g transform="rotate(-3 1478 128)"><rect x="1436" y="86" width="84" height="84" rx="8" fill="#A8402A"/><text x="1478" y="147" font-family="Kaiti SC, STKaiti, SimSun, serif" font-size="50" fill="#FFFFFF" text-anchor="middle">札</text></g>
+  <text x="1436" y="800" font-family="Georgia, serif" font-size="230" fill="#2E4A68" opacity="0.07" text-anchor="end">12</text>
+  <text font-family="Kaiti SC, STKaiti, SimSun, serif" font-size="78" fill="#1F1B16"><tspan x="96" y="284">谁在替他人说话</tspan></text>
+  <text font-family="Kaiti SC, STKaiti, SimSun, serif" font-size="30" fill="#6B655C"><tspan x="96" y="358">写文化与民族志的表述危机</tspan></text>
+  <g><circle cx="1050" cy="570" r="70" fill="none" stroke="#2E4A68" stroke-width="2.4" opacity="0.4"/><circle cx="1090" cy="570" r="120" fill="none" stroke="#A8402A" stroke-width="2.4" opacity="0.85"/><circle cx="1130" cy="570" r="170" fill="none" stroke="#2E4A68" stroke-width="2.4" opacity="0.4"/><line x1="900" y1="480" x2="980" y2="480" stroke="#2E4A68" stroke-width="2" opacity="0.3"/><line x1="900" y1="535" x2="980" y2="535" stroke="#2E4A68" stroke-width="2" opacity="0.3"/><line x1="900" y1="590" x2="980" y2="590" stroke="#2E4A68" stroke-width="2" opacity="0.3"/><line x1="900" y1="645" x2="980" y2="645" stroke="#2E4A68" stroke-width="2" opacity="0.3"/></g>
+  <text x="150" y="822" font-family="Kaiti SC, STKaiti, SimSun, serif" font-size="22" fill="#8F887B" letter-spacing="2">制度与身份</text>
+</svg>

@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#FAFBFC"/>
+  <rect x="36" y="36" width="1528" height="828" fill="none" stroke="#E6E9ED" stroke-width="1.5"/>
+  <text x="96" y="118" font-family="Kaiti SC, STKaiti, Noto Serif CJK SC, SimSun, serif" font-size="24" letter-spacing="8" fill="#8F887B">人文札记·第 47 篇</text>
+  <g transform="rotate(-3 1440 120)"><rect x="1404" y="82" width="84" height="84" rx="8" fill="#A8402A"/><text x="1446" y="143" font-family="Kaiti SC, STKaiti, Noto Serif CJK SC, SimSun, serif" font-size="50" fill="#FFFFFF" text-anchor="middle">札</text></g>
+
+  <text x="150" y="310" font-family="Kaiti SC, STKaiti, Noto Serif CJK SC, SimSun, serif" font-size="78" fill="#1F1B16">宗族</text>
+  <text x="150" y="372" font-family="Kaiti SC, STKaiti, Noto Serif CJK SC, SimSun, serif" font-size="30" fill="#6B655C">一个村庄的公共品是谁出的钱</text>
+
+  <g>
+    <line x1="1110" y1="380" x2="1110" y2="400" stroke="#E6E9ED" stroke-width="1.5"/>
+    <line x1="1110" y1="400" x2="1010" y2="450" stroke="#E6E9ED" stroke-width="1.2"/>
+    <line x1="1110" y1="400" x2="1110" y2="450" stroke="#E6E9ED" stroke-width="1.2"/>
+    <line x1="1110" y1="400" x2="1210" y2="450" stroke="#E6E9ED" stroke-width="1.2"/>
+    <line x1="1010" y1="470" x2="960" y2="544" stroke="#E6E9ED" stroke-width="1"/>
+    <line x1="1010" y1="470" x2="1060" y2="544" stroke="#E6E9ED" stroke-width="1"/>
+    <line x1="1110" y1="470" x2="1060" y2="544" stroke="#E6E9ED" stroke-width="1"/>
+    <line x1="1110" y1="470" x2="1160" y2="544" stroke="#E6E9ED" stroke-width="1"/>
+    <line x1="1210" y1="470" x2="1160" y2="544" stroke="#E6E9ED" stroke-width="1"/>
+    <line x1="1210" y1="470" x2="1260" y2="544" stroke="#E6E9ED" stroke-width="1"/>
+    <line x1="960" y1="560" x2="932" y2="630" stroke="#E6E9ED" stroke-width="0.8"/>
+    <line x1="960" y1="560" x2="988" y2="630" stroke="#E6E9ED" stroke-width="0.8"/>
+    <line x1="1060" y1="560" x2="1032" y2="630" stroke="#E6E9ED" stroke-width="0.8"/>
+    <line x1="1060" y1="560" x2="1088" y2="630" stroke="#E6E9ED" stroke-width="0.8"/>
+    <line x1="1060" y1="560" x2="1032" y2="630" stroke="#E6E9ED" stroke-width="0.8"/>
+    <line x1="1060" y1="560" x2="1088" y2="630" stroke="#E6E9ED" stroke-width="0.8"/>
+    <line x1="1160" y1="560" x2="1132" y2="630" stroke="#E6E9ED" stroke-width="0.8"/>
+    <line x1="1160" y1="560" x2="1188" y2="630" stroke="#E6E9ED" stroke-width="0.8"/>
+    <line x1="1160" y1="560" x2="1132" y2="630" stroke="#E6E9ED" stroke-width="0.8"/>
+    <line x1="1160" y1="560" x2="1188" y2="630" stroke="#E6E9ED" stroke-width="0.8"/>
+    <line x1="1260" y1="560" x2="1232" y2="630" stroke="#E6E9ED" stroke-width="0.8"/>
+    <line x1="1260" y1="560" x2="1288" y2="630" stroke="#E6E9ED" stroke-width="0.8"/>
+    <circle cx="1110" cy="380" r="8" fill="#2E4A68"/>
+    <circle cx="1010" cy="470" r="5.5" fill="#2E4A68"/>
+    <circle cx="1110" cy="470" r="5.5" fill="#2E4A68"/>
+    <circle cx="1210" cy="470" r="5.5" fill="#2E4A68"/>
+    <circle cx="960" cy="560" r="4" fill="#2E4A68" opacity="0.75"/>
+    <circle cx="1060" cy="560" r="4" fill="#2E4A68" opacity="0.75"/>
+    <circle cx="1060" cy="560" r="4" fill="#2E4A68" opacity="0.75"/>
+    <circle cx="1160" cy="560" r="4" fill="#2E4A68" opacity="0.75"/>
+    <circle cx="1160" cy="560" r="4" fill="#2E4A68" opacity="0.75"/>
+    <circle cx="1260" cy="560" r="4" fill="#2E4A68" opacity="0.75"/>
+    <circle cx="932" cy="640" r="2.6" fill="#B3AA9C"/>
+    <circle cx="988" cy="640" r="2.6" fill="#B3AA9C"/>
+    <circle cx="1032" cy="640" r="2.6" fill="#B3AA9C"/>
+    <circle cx="1088" cy="640" r="2.6" fill="#B3AA9C"/>
+    <circle cx="1032" cy="640" r="2.6" fill="#B3AA9C"/>
+    <circle cx="1088" cy="640" r="2.6" fill="#B3AA9C"/>
+    <circle cx="1132" cy="640" r="2.6" fill="#B3AA9C"/>
+    <circle cx="1188" cy="640" r="2.6" fill="#B3AA9C"/>
+    <circle cx="1132" cy="640" r="2.6" fill="#B3AA9C"/>
+    <circle cx="1188" cy="640" r="2.6" fill="#B3AA9C"/>
+    <circle cx="1232" cy="640" r="2.6" fill="#B3AA9C"/>
+    <circle cx="1288" cy="640" r="2.6" fill="#B3AA9C"/>
+    <line x1="980" y1="740" x2="1240" y2="740" stroke="#E6E9ED" stroke-width="1"/>
+    <text x="1110" y="800" font-family="Kaiti SC, STKaiti, Noto Serif CJK SC, SimSun, serif" font-size="18" fill="#B3AA9C" text-anchor="middle" letter-spacing="1">宗族 · 弗里德曼 · 公共品供给</text>
+  </g>
+
+  <text x="150" y="822" font-family="Kaiti SC, STKaiti, Noto Serif CJK SC, SimSun, serif" font-size="22" fill="#8F887B" letter-spacing="2">制度与身份</text>
+</svg>

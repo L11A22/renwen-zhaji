@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#FAFBFC"/>
+  <rect x="36" y="36" width="1528" height="828" fill="none" stroke="#E6E9ED" stroke-width="1.5"/>
+  <text x="96" y="118" font-family="Kaiti SC, STKaiti, Noto Serif CJK SC, SimSun, serif" font-size="24" letter-spacing="8" fill="#8F887B">人文札记·第 55 篇</text>
+  <g transform="rotate(-3 1440 120)"><rect x="1404" y="82" width="84" height="84" rx="8" fill="#A8402A"/><text x="1446" y="143" font-family="Kaiti SC, STKaiti, Noto Serif CJK SC, SimSun, serif" font-size="50" fill="#FFFFFF" text-anchor="middle">札</text></g>
+
+  <text x="150" y="310" font-family="Kaiti SC, STKaiti, Noto Serif CJK SC, SimSun, serif" font-size="78" fill="#1F1B16">63 岁</text>
+  <text x="150" y="372" font-family="Kaiti SC, STKaiti, Noto Serif CJK SC, SimSun, serif" font-size="30" fill="#6B655C">一份要多缴五年的账</text>
+
+  <g>
+    <rect x="930" y="350" width="340" height="400" fill="none" stroke="#2E4A68" stroke-width="2"/>
+    <rect x="985" y="405" width="230" height="345" fill="none" stroke="#AAB2BD" stroke-width="1.5"/>
+    <line x1="985" y1="750" x2="1215" y2="750" stroke="#2E4A68" stroke-width="3"/>
+    <line x1="1100" y1="405" x2="1100" y2="750" stroke="#E6E9ED" stroke-width="1" stroke-dasharray="3 5"/>
+    <line x1="930" y1="750" x2="1420" y2="750" stroke="#E6E9ED" stroke-width="1"/>
+    <line x1="1270" y1="350" x2="1420" y2="350" stroke="#E6E9ED" stroke-width="1" stroke-dasharray="4 4"/>
+    <text x="1110" y="800" font-family="Kaiti SC, STKaiti, Noto Serif CJK SC, SimSun, serif" font-size="18" fill="#B3AA9C" text-anchor="middle" letter-spacing="1">延迟退休 · 养老保险 · 退休年龄</text>
+  </g>
+
+  <text x="150" y="822" font-family="Kaiti SC, STKaiti, Noto Serif CJK SC, SimSun, serif" font-size="22" fill="#8F887B" letter-spacing="2">制度与身份</text>
+</svg>

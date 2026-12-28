@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#FAFBFC"/>
+  <rect x="36" y="36" width="1528" height="828" fill="none" stroke="#E6E9ED" stroke-width="1.5"/>
+  <text x="96" y="118" font-family="Kaiti SC, STKaiti, SimSun, serif" font-size="24" letter-spacing="8" fill="#8F887B">人文札记·第 23 篇</text>
+  <g transform="rotate(-3 1478 128)"><rect x="1436" y="86" width="84" height="84" rx="8" fill="#A8402A"/><text x="1478" y="147" font-family="Kaiti SC, STKaiti, SimSun, serif" font-size="50" fill="#FFFFFF" text-anchor="middle">札</text></g>
+  <text x="96" y="300" font-family="Kaiti SC, STKaiti, SimSun, serif" font-size="78" fill="#1F1B16">两个数，一张表</text>
+  <text x="96" y="370" font-family="Kaiti SC, STKaiti, SimSun, serif" font-size="30" fill="#6B655C">中国消费率之争</text>
+  <g>
+    <text x="860" y="450" font-family="Georgia, serif" font-size="88" fill="#A8402A" opacity="0.85">39%</text>
+    <line x1="860" y1="478" x2="1240" y2="478" stroke="#2E4A68" stroke-width="1" opacity="0.2"/>
+    <text x="860" y="560" font-family="Georgia, serif" font-size="88" fill="#2E4A68" opacity="0.5">68%</text>
+    <line x1="860" y1="588" x2="1240" y2="588" stroke="#2E4A68" stroke-width="1" opacity="0.2"/>
+    <text x="860" y="670" font-family="Georgia, serif" font-size="88" fill="#2E4A68" opacity="0.3">54%</text>
+    <text x="860" y="722" font-family="Kaiti SC, STKaiti, SimSun, serif" font-size="21" fill="#8F887B" letter-spacing="1">中国 · 美国 · 欧盟</text>
+  </g>
+  <text x="150" y="822" font-family="Kaiti SC, STKaiti, SimSun, serif" font-size="22" fill="#8F887B" letter-spacing="2">制度与身份</text>
+</svg>

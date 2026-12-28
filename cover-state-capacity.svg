@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, Noto Sans SC, sans-serif">
+<rect width="1600" height="900" fill="#FAFBFC"/>
+<rect x="36" y="36" width="1528" height="828" fill="none" stroke="#E6E9ED" stroke-width="2"/>
+<text x="96" y="122" font-size="24" letter-spacing="8" fill="#8F887B">人文札记</text>
+<text x="1440" y="798" text-anchor="end" font-size="230" font-weight="700" fill="#221F1A" opacity="0.07" font-family="Georgia, Times New Roman, serif">22</text>
+<g transform="rotate(-3 1478 128)">
+  <rect x="1436" y="86" width="84" height="84" rx="8" fill="#A8402A"/>
+  <text x="1478" y="147" text-anchor="middle" font-size="50" font-weight="700" fill="#FAFBFC" font-family="Kaiti SC, STKaiti, KaiTi, Songti SC, SimSun, serif">札</text>
+</g>
+<text font-size="68" font-weight="700" fill="#221F1A" font-family="Kaiti SC, STKaiti, KaiTi, Songti SC, SimSun, serif">
+  <tspan x="150" y="252">国</tspan><tspan x="150" y="324">家</tspan><tspan x="150" y="396">能</tspan><tspan x="150" y="468">力</tspan>
+</text>
+<text x="96" y="634" font-size="29" fill="#6B655C">一个什么都能解释的词</text>
+<g stroke="#221F1A" fill="none" stroke-linecap="round" stroke-width="3">
+  <line x1="820" y1="760" x2="1360" y2="760" opacity="0.30"/>
+  <rect x="850" y="640" width="60" height="120" opacity="0.26"/>
+  <rect x="940" y="500" width="60" height="260" opacity="0.34"/>
+  <rect x="1030" y="580" width="60" height="180" opacity="0.28"/>
+  <rect x="1120" y="420" width="60" height="340" opacity="0.40"/>
+  <rect x="1210" y="660" width="60" height="100" opacity="0.24"/>
+</g>
+<g stroke="#A8402A" fill="none" stroke-width="3" opacity="0.6" stroke-dasharray="10 9">
+  <line x1="850" y1="470" x2="1300" y2="470"/>
+</g>
+<text x="820" y="808" font-size="21" fill="#8F887B">五个指标　五个高低</text>
+</svg>

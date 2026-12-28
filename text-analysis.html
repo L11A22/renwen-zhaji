@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,follow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="applicable-device" content="pc,mobile">
+<meta name="color-scheme" content="light dark">
+<title>文本怎么变成数据：内容分析的四种做法与三道边界 · 人文札记</title>
+<meta name="description" content="把文本变成数字不是一句「做了内容分析」就能交代的。本文拆开四种做法——人工编码、词典与词频、监督分类与主题模型、大语言模型标注——以及它们各自要过的三道边界：信度、效度、语料与预处理。">
+
+<meta name="citation_title" content="文本怎么变成数据：内容分析的四种做法与三道边界"><meta name="citation_author" content="洛安"><meta name="citation_publication_date" content="2026/12/25"><meta name="citation_fulltext_html_url" content="https://renwenzhaji.cn/text-analysis.html"><meta name="citation_abstract_html_url" content="https://renwenzhaji.cn/text-analysis.html"><meta name="citation_language" content="zh-CN"><meta name="citation_journal_title" content="人文札记"><link rel="alternate" hreflang="en" href="https://renwenzhaji.cn/en/text-analysis.html">
+<meta name="theme-color" content="#F6F4EF" id="meta-theme">
+<script src="theme-init.js?v=202612271601"></script>
+<link rel="alternate" type="application/rss+xml" title="人文札记 · RSS" href="https://renwenzhaji.cn/rss.xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="canonical" href="https://renwenzhaji.cn/text-analysis.html">
+<meta property="og:url" content="https://renwenzhaji.cn/text-analysis.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="文本怎么变成数据：内容分析的四种做法与三道边界 · 人文札记">
+<meta property="og:description" content="把文本变成数字不是一句「做了内容分析」就能交代的。本文拆开四种做法——人工编码、词典与词频、监督分类与主题模型、大语言模型标注——以及它们各自要过的三道边界：信度、效度、语料与预处理。">
+<meta property="og:site_name" content="人文札记">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://renwenzhaji.cn/cover-text-analysis.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta property="og:image:alt" content="文本怎么变成数据：内容分析的四种做法与三道边界 · 人文札记">
+<meta name="twitter:image" content="https://renwenzhaji.cn/cover-text-analysis.png">
+<link rel="stylesheet" href="style.css?v=202612271601">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@context": "https://schema.org", "@type": "Article", "headline": "文本怎么变成数据：内容分析的四种做法与三道边界", "datePublished": "2026-12-25", "dateModified": "2026-12-25", "author": {"@type": "Person", "name": "洛安"}, "contributor": {"@type": "Organization", "name": "AI（协助查证与起草）"}, "publisher": {"@type": "Organization", "name": "人文札记"}, "mainEntityOfPage": "https://renwenzhaji.cn/text-analysis.html", "description": "把文本变成数字不是一句「做了内容分析」就能交代的。本文拆开四种做法——人工编码、词典与词频、监督分类与主题模型、大语言模型标注——以及它们各自要过的三道边界：信度、效度、语料与预处理。", "image": "https://renwenzhaji.cn/cover-text-analysis.svg", "wordCount": 7958, "inLanguage": "zh-CN", "version": "1.0", "identifier": "https://renwenzhaji.cn/text-analysis", "articleSection": "传播学", "keywords": ["传播学"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://renwenzhaji.cn/"}, {"@type": "ListItem", "position": 2, "name": "学术", "item": "https://renwenzhaji.cn/series.html#学术"}, {"@type": "ListItem", "position": 3, "name": "文本怎么变成数据：内容分析的四种做法与三道边界", "item": "https://renwenzhaji.cn/text-analysis.html"}]}]}</script>
+</head>
+<body class="art" data-page="article" data-slug="text-analysis" data-root="">
+<a class="skip" href="#main">跳到正文</a>
+<header class="site-head" id="site-head"><div class="bar wrap"><a class="logo" href="index.html" aria-label="人文札记 · 回到首页"><span class="logo-seal" aria-hidden="true">札</span><span class="logo-text">人文札记</span></a><button class="nav-btn" id="nav-open" type="button" aria-expanded="false" aria-controls="nav" aria-label="打开目录">菜单</button><nav id="nav" aria-label="主导航"><details class="nav-grp"><summary>文章</summary><div class="nav-sub"><a href="archive.html">归档 · 按时间</a><a href="catalog.html">索引 · 按主题</a><a href="map.html">阅读地图</a><a href="timeline.html">时间线</a><a href="notes.html">札记</a></div></details><a class="nav-link" href="tags.html">学科</a><details class="nav-grp"><summary>专题</summary><div class="nav-sub"><a href="series.html#制度与身份">制度与身份</a><a href="series.html#学科的自我怀疑">学科的自我怀疑</a><a href="series.html#平台与世代">平台与世代</a><a href="series.html#名与实">名与实</a><a href="series.html#学术">学术</a></div></details><details class="nav-grp"><summary>书单</summary><div class="nav-sub"><a href="books.html">书目</a><a href="concepts.html">词条</a><a href="concept-map.html">概念地图</a><a href="citations.html">引文</a><a href="readers.html">读本</a><a href="ebook.html">电子书</a></div></details><details class="nav-grp"><summary>工具</summary><div class="nav-sub"><a href="tools.html">工具首页</a><a href="tool-citation.html">引文格式转换</a><a href="tool-notes.html">注释编号检查</a><a href="tool-punct.html">标点与混排</a><a href="tool-samplesize.html">样本量速算</a><a href="tool-validity.html">效度自查</a><a href="tool-alpha.html">信度 α</a><a href="tool-proposal.html">开题检查表</a><a href="tool-matrix.html">文献矩阵</a><a href="tool-effectsize.html">效应量换算</a><a href="tool-ci.html">置信区间</a><a href="tool-wordcount.html">字数统计</a><a href="tool-ttest.html">t 检验 p 值</a><a href="tool-biblio.html">文献整理</a></div></details><details class="nav-grp"><summary>关于</summary><div class="nav-sub"><a href="about.html">关于本站</a><a href="guide.html">使用指南</a><a href="discuss.html">讨论线</a><a href="policy.html">办刊说明</a><a href="revisions.html">修订记录</a><a href="data.html">数据</a><a href="privacy.html">隐私说明</a></div></details></nav><div class="acts"><button class="pill" id="search-open" type="button" title="快捷键 Ctrl+K 或 /"><span aria-hidden="true">⌕</span>检索<kbd>⌘K</kbd></button><a class="pill en-link" href="/renwen-zhaji/en/" hreflang="en" lang="en" title="English version">EN</a><a class="pill" href="favorites.html" title="收藏夹"><span aria-hidden="true">☆</span><span class="badge num" id="fav-badge" hidden>0</span></a><button class="pill" id="theme-toggle" type="button" aria-label="切换夜间模式">夜间</button></div></div></header>
+
+<main id="main" tabindex="-1">
+
+
+<div class="wrap art-hero"><p class="back"><a class="pill" href="index.html">← 返回目录</a></p>
+<figure class="cover cover-hero"><img src="cover-text-analysis.svg" alt="题图插画" width="1600" height="900" fetchpriority="high" decoding="async"></figure>
+<header class="art-head"><div class="art-meta"><a class="chip chip-cat" href="tags.html#cat-传播学">传播学</a><a class="chip chip-series" href="series.html#学术">学术</a><span class="meta-dot">·</span><span class="num">2026.12.25</span><span class="meta-dot">·</span><span class="num">7958 字</span></div>
+<h1>文本怎么变成数据：内容分析的四种做法与三道边界</h1>
+<p class="standfirst">把文本变成数字不是一句「做了内容分析」就能交代的。本文拆开四种做法——人工编码、词典与词频、监督分类与主题模型、大语言模型标注——以及它们各自要过的三道边界：信度、效度、语料与预处理。</p>
+<p class="byline"><a class="byline-link" href="author-luoan.html">洛安</a></p></header>
+<div class="toolbar"><button type="button" class="tool-btn" id="fav-btn" data-slug="text-analysis">☆ 收藏</button><button type="button" class="tool-btn" id="share-btn">⧉ 复制链接</button><button type="button" class="tool-btn" id="cite-btn">❞ 复制引用</button><button type="button" class="tool-btn" id="promo-btn">✦ 分享文案</button><button type="button" class="tool-btn" id="print-btn" aria-label="打印或导出 PDF">⎙ 打印</button><a class="tool-btn" href="dual-text-analysis.html">中英对照</a><span class="tool-sep" aria-hidden="true"></span><button type="button" class="tool-btn" id="fs-minus" title="缩小字号" aria-label="缩小字号">A−</button><button type="button" class="tool-btn" id="fs-plus" title="放大字号" aria-label="放大字号">A＋</button></div>
+</div>
+<div class="wrap art-grid">
+<details class="toc-m"><summary>目录 · 9 节</summary><a href="#sec-1"><span class="no">一</span>引言：一句被略过的方法</a><a href="#sec-2"><span class="no">二</span>传统：从编码表到编码员</a><a href="#sec-3"><span class="no">三</span>做法一：词典与词频</a><a href="#sec-4"><span class="no">四</span>做法二：监督分类与主题模型</a><a href="#sec-5"><span class="no">五</span>做法三：大语言模型标注</a><a href="#sec-6"><span class="no">六</span>三道边界：信度、效度、语料</a><a href="#sec-7"><span class="no">七</span>中文语境的三个具体麻烦</a><a href="#sec-8"><span class="no">八</span>报告清单与结论</a><a href="#sec-notes"><span class="no">参考文献</span></a></details><aside class="toc" aria-label="目录"><p class="toc-t">目 录</p><a href="#sec-1"><span class="no">一</span>引言：一句被略过的方法</a><a href="#sec-2"><span class="no">二</span>传统：从编码表到编码员</a><a href="#sec-3"><span class="no">三</span>做法一：词典与词频</a><a href="#sec-4"><span class="no">四</span>做法二：监督分类与主题模型</a><a href="#sec-5"><span class="no">五</span>做法三：大语言模型标注</a><a href="#sec-6"><span class="no">六</span>三道边界：信度、效度、语料</a><a href="#sec-7"><span class="no">七</span>中文语境的三个具体麻烦</a><a href="#sec-8"><span class="no">八</span>报告清单与结论</a><a href="#sec-notes"><span class="no">参考文献</span></a></aside>
+<article class="body">
+<div class="art-key"><p class="ak-lab">三句话</p><ul><li>四种做法真正的差别不在算法新旧，而在「谁定义了类别」：编码表、词表、标注样本，还是提示词。</li><li>最常见的三道失守：只报百分比一致不报 Kappa 或 α；把词频比例直接当态度；不交代语料怎样抽样与清洗、模型用哪一版。</li><li>内容分析的数据是造出来的，不是读出来的；合格的方法一节应写到别人能照着重做一遍的程度。</li></ul></div><details class="abs-m"><summary>摘要</summary><p class="lead paper-abs"><strong>摘要</strong>：【目的】在中文社会科学里，「文本」正从论据的出处变成分析的对象：内容分析、计算文本分析与大语言模型标注先后进入课堂与期刊。但「文本怎样变成数字」常被略过，方法一节只剩一句「进行了内容分析」。本文要问：从文本到数据有哪几种做法，各自把什么当证据，又各自在哪三道边界上容易失守。【方法】以内容分析的方法论传统（Berelson、Krippendorff、Neuendorf）与「文本即数据」的几篇综述（Grimmer 与 Stewart；Gentzkow、Kelly 与 Taddy）为主线，拆解人工编码、词典与词频、监督分类与主题模型、大语言模型标注四种做法的工序，再用信度、效度、语料与预处理三道边界逐段检查；并结合中文文本的特点（无空格、标点与异体字、平台语料）作补充。【结果】四种做法的差别不在算法新旧，而在「谁定义了类别」：人工编码把定义放在编码表上，词典法放在词表上，监督学习放在标注样本上，大语言模型放在提示词上——定义放在哪里，误差就从哪里进来。三道边界上最常见的失守是：只报百分比一致不报 Kappa 或 α，把词频比例直接当态度，不交代语料怎样抽样与清洗，不写模型版本与提示词。【结论】内容分析的数据是「造」出来的而非「读」出来的；合格的方法一节应把工序写到别人能照着重做一遍的程度。</p><p class="paper-kw"><strong>关键词</strong>：内容分析；计算文本分析；信度；效度；大语言模型；文本即数据</p></details>
+
+<h2 class="sec-h" id="sec-1"><span class="no">一</span>引言：一句被略过的方法</h2>
+<p>读一篇用内容分析做的论文，方法一节常常只有两三句：「以某年的报刊社论为样本，对其主题进行了内容分析」「抓取某平台 1 万条帖子，统计了各主题的占比」「用大模型对样本逐条编码」。样本多大、主题怎么来的、编码表长什么样、两个编码员给出不同答案时怎么办、模型是哪一版、提示词怎么写——这些决定数字的事，多被压进一句「进行了分析」。读者于是看到的是一排整齐的百分比，看不见那排数字是被谁、按哪条规则造出来的。</p>
+<p>这不只是一个写作习惯问题。内容分析之所以是一门方法，正是因为它把「读」变成可检查的工序：Berelson 在一九五二年给出的定义强调「客观、系统、定量地描述传播的显明内容」<sup class="fn"><a id="r1-1" href="#fn1">〔1〕</a></sup>；Krippendorff 后来改写得更准确——内容分析是「从文本（或其他有意义材料）作出可复现、有效的推论，推论指向文本的使用语境」的技术<sup class="fn"><a id="r2-1" href="#fn2">〔2〕</a></sup>。两个定义连起来看，重点在后半句：数字不是终点，「从文本推到语境」才是；而为了让这个推论站得住，从文本到数字这一段必须是可复现的。</p>
+<p>本文不讨论「内容分析该不该做」，只讨论从文本到数字这一段路：有哪几种做法，每一种把什么当作自己命题的依据，又各自在哪几道边界上容易失守。为便于对照，下文把四种做法摆在同一张工序表上——人工编码、词典与词频、监督分类与主题模型、大语言模型标注——再用三道边界去查它们：信度（reliability）、效度（validity）、语料与预处理（corpus and preprocessing）。最后两节落到中文语境的几个具体麻烦，以及一份可以抄进方法节的报告清单。</p>
+
+<h2 class="sec-h" id="sec-2"><span class="no">二</span>传统：从编码表到编码员</h2>
+<p>内容分析的起点不是数字，而是一张编码表（codebook）。研究者先把自己关心的构念落成变量的取值：一篇社论的主题归入哪一类，一句评论的情绪分成几档，一个政策文本写到哪些工具。这张表要能被另一个人照着用，所以它必须把「什么算这一类」写明白——不是举例，是规则。Berelson 之所以强调「客观、系统」，针对的正是研究者读文本时不可复核的随意性：同一段文字，昨天读是一种意思，今天读是另一种意思，读者换了人也换一种读法。</p>
+<p>二十世纪三十至四十年代的宣传研究把做整张编码表、培训编码员、抽查复核的做法立了起来；战后这套流程进入大众传播研究，成为「内容分析」的标准样式<sup class="fn"><a id="r1-2" href="#fn1">〔1〕</a></sup><sup class="fn"><a id="r3-1" href="#fn3">〔3〕</a></sup>。它的工序可以拆成四步：定义构念（想测什么）——列出变量与取值——培训编码员并做抽样编码——报告一致性；通过之后，才谈占比、比较与推论。Krippendorff 的贡献是把这段话倒了过来：他把「使用语境」放在最前，提醒编码表是服务于推论的——如果研究要推的是「报道如何呈现某群体」，那么编码表就必须为这个推论而设，而不是为「能编出来」而设<sup class="fn"><a id="r2-2" href="#fn2">〔2〕</a></sup>。</p>
+<p>这套传统常常被当成「旧方法」：太慢，编码表是人手写的，编码员要培训几周。但它的确有后来者没有的两个优点。其一，任何一处编码都能回到规则上检查——研究者可以追问「这条为什么归到这一类」。其二，它把效度问题摆到明处：一个变量归到哪一类，是研究者对构念的承诺。后来出现的词典法与机器学习，并没有取消这两个要求，只是把定义搬去了别处——搬到了词表里，搬到了标注样本里，或者搬到了提示词里。</p>
+
+<aside class="mid-hint"><p class="mh-lab">同一系列 · 学术</p><a class="mh-item" href="external-validity.html"><span class="mh-t">实验室里的世界能推广到哪：实验的外部效度与它的批评</span><span class="mh-c">心理学</span></a><a class="mh-item" href="interview-evidence.html"><span class="mh-t">访谈能证明什么：口述证据的三道关</span><span class="mh-c">社会学</span></a><a class="mh-item" href="sampling-representativeness.html"><span class="mh-t">抽样与代表性：一个样本怎样才算「代表」</span><span class="mh-c">社会学</span></a><p class="mh-more"><a href="series.html#学术">看完整系列 →</a></p></aside><p class="mid-sub">新文章会寄到邮箱。<a href="subscribe.html">订阅</a> · <a href="rss.xml">RSS</a></p><h2 class="sec-h" id="sec-3"><span class="no">三</span>做法一：词典与词频</h2>
+<p>最省力的做法是拿一本现成的词表：把每个词归好类，再用程序统计文本里各类词出现的次数，除以总词数得到一个比例，把它当作某类心理或情绪特征的操作化。心理语言学家用的 LIWC 是最典型的一种：它把词分成代词、情绪词、认知词等类别，把一篇文本「翻译」成一串百分比<sup class="fn"><a id="r4-1" href="#fn4">〔4〕</a></sup>。情感分析走的是同一条路：正面词记正分，负面词记负分，句子里出现否定词或程度副词时对分值做修正，最后加总<sup class="fn"><a id="r5-1" href="#fn5">〔5〕</a></sup>。这条路的优点是透明的——词表公开，谁都可以拿同一句话重算一遍；也是所有做法里最像「可复现」的一种。</p>
+<p>问题在于，词表把定义写死在了「词」上。汉语里的多义词、反讽、临时义都不在词表的考虑内：「呵呵」的字面是笑，「被平均」「改革永远在路上」的字面没带任何态度，「这个方案很优秀」与「这个方案很优秀？」的差别全在标点上；英文里同一词形也常跨类（「bear」既是熊也是承受）。词典法的输出是一份可复核的词频表，但它能否称作「态度」「情绪」「立场」，并不是计数本身能回答的：词典是构念与词之间的映射，映射当初是谁定的、在什么语料上定的、换一种文体还成不成立，都要在效度一节交代<sup class="fn"><a id="r4-2" href="#fn4">〔4〕</a></sup>。另一个常被忽略的细节是分母：按总词数还是按句子数、按字符数，比例会变，结论的稳健性也就跟着变。</p>
+<p>因此词典法最适合两类研究：一是有明确、可枚举的语义范畴（例如某批文件里出现了哪些法定权限名词），二是用作对照或初筛（先看总体趋势，再用人工编码验证一批样本）。把它一路推到「测出了公众情绪」而不做验证，是这一类做法最常见的越界。</p>
+
+<h2 class="sec-h" id="sec-4"><span class="no">四</span>做法二：监督分类与主题模型</h2>
+<p>第二种做法先请人把一小批文本分好类，再让算法把「人看出来的规则」泛化到全部文本。监督分类的工序最接近传统内容分析：研究者先按编码表标注一定数量的样本（训练集与测试集分开），再把文字变成特征（词频、字、n-gram 或词向量），让算法学出一个分类器，最后在测试集上报告它与人工标注的一致程度<sup class="fn"><a id="r6-1" href="#fn6">〔6〕</a></sup>。这里决定类别含义的，不再是词表，而是那份标注样本：标注样本的类别偏斜、标注规范模糊、测试集漏掉某一类，都会把错误以「准确率 92%」的样子写进结论。至于要标多少条才够，并没有一个通行数字：类别越多、边界越模糊、越接近长尾，所需标注越多；但有一条最低要求——每个类别在测试集里都要有足够的条数，并且要报告「只看多数类」的基准（baseline），否则九十多个点的高准确率可能只说明样本不平衡。Grimmer 与 Stewart 的说法可以概括为：自动抽取的「量」要经过人工效验，才配得上「内容分析」这个名字<sup class="fn"><a id="r6-2" href="#fn6">〔6〕</a></sup>。</p>
+<p>另一支是无监督的：不给类别，让模型自己「找」结构。最常用的是 LDA 主题模型——假设每篇文档是若干主题的混合，每个主题是词的分布，模型从语料里把这两层分布估出来<sup class="fn"><a id="r7-1" href="#fn7">〔7〕</a></sup>。它不需要人标注，看上去很省事，但「主题」的含义是算出来的，并非人定的：一个主题可以由「政府、政策、工作、推动」这串词组成，可它究竟是一个议题，还是官方文件里的一团通用词，模型自己不作答。Chang 等做过一组人机对照实验：自动的排序指标与人读出来的「主题是否连贯」相关并不高，这提醒研究者不能只把主题模型的结果当成「机器发现的议题」<sup class="fn"><a id="r8-1" href="#fn8">〔8〕</a></sup>。后来把协变量放进模型的结构主题模型（STM），可以让主题的占比随年份、来源、作者而变化，但它的估计仍取决于前面那些被处理过的文本<sup class="fn"><a id="r9-1" href="#fn9">〔9〕</a></sup>。</p>
+<p>这一类做法真正的边界在预处理，而预处理几乎总在正文里被一句「对文本进行了清洗」带过。Denny 与 Spirling 把「清洗」摊开来看：去掉停用词、词干化、限制词表长度这些看似技术性的选择，会实质性地改变文档相似度、分类效果和句法的方面（他们给了大量实证对照），因此不能当作无关紧要去处理；处理方式应随研究目的而定，并在文中交代清楚<sup class="fn"><a id="r10-1" href="#fn10">〔10〕</a></sup>。Gentzkow、Kelly 与 Taddy 的综述把这一步总结为：文本作为数据的价值，取决于能否把文本转换成可用于推断的结构化变量——方法很多，但每一步都得有人为决定<sup class="fn"><a id="r11-1" href="#fn11">〔11〕</a></sup>。</p>
+
+<h2 class="sec-h" id="sec-5"><span class="no">五</span>做法三：大语言模型标注</h2>
+<p>第三种做法出现得最晚，也最快被当成「省人工的捷径」：不写程序，不标训练集，直接把编码表写成一段提示词，把文本连同提示词一起交给大语言模型，让它逐条给出类别。这就是「零样本标注」（zero-shot）——模型的答案来自它的训练，而不是本研究的标注样本。Gilardi 等做过一次正面对照：把若干文本标注任务同时交给大语言模型与众包工人，比较准确率与标注一致性，结论是大语言模型在多数任务上不输、甚至超过众包工人，且更便宜、更快<sup class="fn"><a id="r12-1" href="#fn12">〔12〕</a></sup>。这类结果很有说服力，也很容易被误读成「以后不必再问编码表怎么写」。</p>
+<p>把大语言模型放进内容分析的流程，大致有三种用法。其一是当标注员，直接产出类别；其二是当「预标员」，先让模型给一遍标签，再由人复核或修改；其三是当「编码表的审稿人」，让它用零样本把一处规则试跑几十条，看看规则有没有歧义。Ziems 等一篇文章的评估相对冷静：大语言模型能降低标注成本、也能在探索阶段帮人看文本，但它会犯与人类不同的错误（包括在反讽、方言、需要外部知识的判断上），不能替代需要建构理论、需要可核对标准的编码；他们主张把大语言模型当作辅助工具，并把它的输出当作需要验证的测量<sup class="fn"><a id="r13-1" href="#fn13">〔13〕</a></sup>。另一条更激进的路是「硅样本」：Argyle 等用语言模型去模拟受访者，生成可与真实调查对比的回答分布，并提出「算法保真度」这一评价标准<sup class="fn"><a id="r14-1" href="#fn14">〔14〕</a></sup>——它提示我们，大模型不仅能标注文本，也能被用来造数据；后一种用法对效度的要求更高。</p>
+<p>这一做法引入的新问题有两条是老方法没有的。第一是「模型会变」：同一段提示词，不同时间调用可能得到不同的模型版本，昨天的标签今天就复现不了——因此必须写明模型名称、版本（有时还包括时间）、温度等参数与完整提示词。第二是「可核对性」：词典可以公开词表，监督学习可以公开标注样本，而一个闭源模型的判断无法从内部追查，只能约等于「请一位没有受过训练、读过很多书、但不会解释理由的编码员来判一遍」。因此，用大语言模型做内容分析至少要交代三件事：模型与提示的关键信息、有没有人工验证集（哪怕只有几十条）、以及模型与人工在验证集上的一致程度<sup class="fn"><a id="r13-2" href="#fn13">〔13〕</a></sup><sup class="fn"><a id="r12-2" href="#fn12">〔12〕</a></sup>。实际操作上，可行的做法是先抽一小批（几十到一百条）做人工验证，把模型与人工的意见分歧逐条抄下来，当作修订编码表的口径与提示词的依据；这比一次就把十万条交给模型要稳，也让「模型到底按什么在判」变得可检查。</p>
+
+<h2 class="sec-h" id="sec-6"><span class="no">六</span>三道边界：信度、效度、语料</h2>
+<p>四种做法在工序上差别很大，但它们都要过同样的三道边界。第一道是信度——换了人（或换了时点、换了提示）还能不能得到同样的结果；第二道是效度——那些结果是不是真的对应了构念；第三道是语料与预处理——文本是从哪里来的、怎么被切分和清洗的。三道边界的次序不能颠倒：信度是效度的必要条件，但通过了信度不等于通过了效度。</p>
+<p><strong>信度不是「一目了然的一致」。</strong>最粗略的做法是让两个编码员各编一份，算一算「同意了多少条」（百分比一致）。它的问题在于类别分布偏斜时会被严重高估：如果九成文本都归第一类，随便猜也能得到九成的「一致」。因此需要用扣除随机一致的指标：Cohen 在 1960 年给出的 Kappa 是用观测一致减随机一致，再除以 1 减随机一致<sup class="fn"><a id="r15-1" href="#fn15">〔15〕</a></sup>；Fleiss 把它推广到多位编码员<sup class="fn"><a id="r16-1" href="#fn16">〔16〕</a></sup>；Krippendorff 的 α 更进一步，能处理多编码员、任意层级（ ordinal 或 interval）的量表，也允许多个编码员对同一份文本给出不同答案<sup class="fn"><a id="r2-3" href="#fn2">〔2〕</a></sup>；Hayes 与 Krippendorff 给出了一份面向编码数据的标准可靠性度量做法，把「用什么统计量」写得更清楚了<sup class="fn"><a id="r17-1" href="#fn17">〔17〕</a></sup>。一个广泛流传的经验规则——0.81 以上「几乎完美」、0.61 到 0.80「高度一致」等等——出自 Landis 与 Koch 1977 年对「有类别数据的观察者一致」的一篇方法文章<sup class="fn"><a id="r18-1" href="#fn18">〔18〕</a></sup>，它管的是普通分类的一致程度，并非为内容分析量身定做；照抄它来给自己的编码定合格线并不妥当。更贴切的门槛是 Krippendorff 给 α 的惯例：一般研究 0.800，探索性研究可放宽到 0.667，但低于此不能声称「有信度」<sup class="fn"><a id="r2-4" href="#fn2">〔2〕</a></sup>。</p>
+<p>信度还有两件常被忽略的事。第一件是「抽了多少、怎么抽」：编码员一致程度不是对着一篇篇文章算的，而是对着一批抽样单元算的——抽的是哪几篇、抽多少、是全部编码还是抽样编码、样本里的类别是否都有足够数量，都会让同一个 α 差出很远；Krippendorff 因此要求把抽样方案写清楚，而不只给一个数<sup class="fn"><a id="r2-5" href="#fn2">〔2〕</a></sup>。第二件是「一致不等于对」：两位编码员若按同一份有歧义的规则、用同一种误读去编码，他们的一致率会很漂亮，但离「真值」可能很远——所以信度只是必要条件，通过了还要过效度这一关。</p>
+<p><strong>效度要回答「量的到底是什么」。</strong>信度好只是说两个人看到同样的东西；如果编码表本身把「冲突」和「质疑」放在同一类，信度高反而说明一致地错。因此效度至少要有<a class="term-link" href="concepts.html#c-three-layers-of-platform-politics">三层</a>证据：第一是内容面的（编码表有没有覆盖构念的各个面向、有没有把相关却不相同的概念混在一起）；第二是关联面的（它的得分与本研究之外的其他指标、其他时点、其他来源对上吗）；第三是后果面的（用它做推断会不会得出不成立的政策含义）。词典法与监督学习方法还要额外证明「从词到构念」的那一步：词表的心理测量属性是原研究者在某类语料上定的，换一种语言、换一种文体要用先在新样本上验证<sup class="fn"><a id="r4-3" href="#fn4">〔4〕</a></sup>。这方面最常见的混淆，是把「语言层面的比例」（如负面词占 5%）直接说成「情绪」（该文作者的情感负向），中间隔着一个未被证明的假设。一个常用的补救是三角互证：同一个构念用两种不同做法各做一遍（例如词表法与人工编码、或大模型与人工编码），看彼此在样本上的一致程度。但要注意，两种做法一致并不等于「测对了」——它们也可能共享同一处误读（比如都按某种流行但并不准确的定义来切词表）。</p>
+<p><strong>语料是「造」出来的，不是「拿到」的。</strong>「大数据」一词容易让人以为文本是现成堆在那里的。boyd 与 Crawford 提醒过：与其说大数据在于「大」，不如说它在于一种搜索、汇聚与交叉引用的能力——数据本身是被选择、被结构、被使用目的塑造的<sup class="fn"><a id="r19-1" href="#fn19">〔19〕</a></sup>。内容分析的抽样至少有四层要交代：来源（哪些报纸、哪些账号）、时间窗（为什么从这一天开始、为什么到这里结束）、抽取方式（全量还是抽样、如何处置转发与转引）、分析单元（一篇、一段、一句，还是一个字）。网络文本还要多一道：平台删掉的那些、被推荐算法推不出来的那些，往往恰恰是「被表达又被隐藏」的部分，它们缺席在数据里，不写出来就会变成「未见」的假象。最后，预处理的八个字——「去掉停用词、标点」——也可能改写结论：删掉否定词（「不」「没」）会把所有否定句的反向意思抹平，删掉停用词会把「的」「了」这类信号一并丢掉<sup class="fn"><a id="r10-2" href="#fn10">〔10〕</a></sup>。所以「清洗」要当作分析的一部分来交代，而不是当作准备工作的脚注。</p>
+
+<h2 class="sec-h" id="sec-7"><span class="no">七</span>中文语境的三个具体麻烦</h2>
+<p>上面说的边界在中文里都还在，另外还多三个具体的麻烦。第一是分词。汉语没有词与词之间的空格，「南京市长江大桥」可以切成「南京市／长江大桥」也可以切成「南京市长／江大桥」，不同分词器、不同词典、不同版本的词表给出的切法不一，分类器学到的是分出来的词，主题模型的主题也是分出来的词，于是「分词」这一步悄悄决定了后面能看见什么。因此中文内容分析不仅要说「用了分词」两个字，还要写清用的是哪一套（例如结巴（jieba）之类、词典版本、是否自定义词典、是否做了新词发现）。第二是字面之外的标记。繁体与简体、异体字、全角半角标点、语气词（「啊」「吧」）、表情符号、网络新词——它们既是信号（表情符号常常是最直接的立场标记），也是噪声（表情符号有几十种写法，同一个「笑」可以是「哈哈」「2333」）。同一粒种子词，在搜索时是否包含这些变体，会使结果差出很远。平台语料还多一层麻烦：同一段内容在转述、截图、折叠里被改写或删节，读者看到的与研究者存下的可能不是同一份；因此要留存抓取的时间、页面与原始快照，并交代抓取工具与当时的界面状态。第三是跨语言的词典。广为使用的词典与情感词表多从英文设计，翻译成中文时译词、义项、词性的对应未必成立；直接拿来用，等于把别人的效度当自己的。这些问题在二十世纪九十年代的中文内容分析教材里已经被点出来（编码表中的「类别定义」要落到可操作、可复核的字面），但到了程序化阶段常被省略<sup class="fn"><a id="r20-1" href="#fn20">〔20〕</a></sup><sup class="fn"><a id="r21-1" href="#fn21">〔21〕</a></sup><sup class="fn"><a id="r22-1" href="#fn22">〔22〕</a></sup>。</p>
+<p>近年来关于「计算传播学」的讨论，正好把选择摆在了明面上：一条路是按新数据重做旧问题（把传统内容分析的手工编码换成自动编码，把问卷换成日志），另一条路是用计算发现旧方法看不见的问题（例如传播网络的拓扑特征、内容主题与受众反应的耦合）。塔娜在综述里把「概念、数据与研究领域」拆开来看，提醒方法移植要落在具体的概念与数据上；祝建华等在对话里也把「计算」放回问题之后——不是「有计算就新型」，而是要回答传播研究的老问题<sup class="fn"><a id="r23-1" href="#fn23">〔23〕</a></sup><sup class="fn"><a id="r24-1" href="#fn24">〔24〕</a></sup>。内容分析的四种做法，正应当按这种标准被放回问题里检查：这一处新做法是在替旧方法省力，还是在用旧方法做不到的方式回答问题。</p>
+
+<h2 class="sec-h" id="sec-8"><span class="no">八</span>报告清单与结论</h2>
+<p>基于上面的检查，一份合格的方法一节至少要写清下面八件事，缺一件都说明某道边界被绕过了：</p>
+<ul>
+<li>（一）语料与抽样：来源、时间窗、抽取方式、分析单元，以及为何这样抽。</li>
+<li>（二）构念与变异：要测的概念是什么，编码表的类别定义与判定规则，类别互斥还是可多选。</li>
+<li>（三）做法与工序：人工编码、词表法、监督分类或大语言模型标注，选哪一条以及为什么；词典法的词表名称与版本。</li>
+<li>（四）信度：抽多少单元做双编码、用的统计量（κ、α 等）与数值，低于门槛时如何处理；大模型做法给出人工验证集与一致程度。</li>
+<li>（五）效度证据：内容、关联与后果三面中至少给了哪几面，以及「词到构念」那一步的证据。</li>
+<li>（六）预处理：分词工具与词典、去停用词与标点、大小写/繁简/异体字如何处理，以及这些选择的理由。</li>
+<li>（七）模型细节：算法与版本、随机种子、参数；大语言模型给出名称、版本、温度与完整提示词。</li>
+<li>（八）可复现与局限：数据、代码、编码表是否公开；哪几处结论依赖了不可得的材料。</li>
+</ul>
+<p>把这份清单放回文章开头那句被略过的方法：它不是要求每篇文章把方法写成一本书，而是要求研究者对自己造的每一个数字说得清来路。内容分析的四条路——人工编码、词表、学习、提示——都在把文本变成数据；它们把定义放在不同的地方，也就把误差放在不同的地方。谁定义了类别，谁要负责把这个定义写到能复核。内容分析史上有过靠数词频数出「民意」的年代，也有过因为「编码员一致率 0.9」被追问而被推翻的结论；今天多了一种能一口气标十万条的工具，对信度、效度与语料的要求一点没少。数字是从文本里「读」出来的这句话只是修辞；数字是造的，造它的人要把工序交代清楚。对读者而言，读到一篇内容分析，不妨先看它的方法一节有没有回答「谁定的类别、信度怎么算、语料怎么来、清洗动了什么」这四个问题；四个问题答得上来，后面的百分比才值得看。</p>
+
+<h2 class="sec-h" id="sec-notes"><span class="no">参考文献</span></h2>
+<ul class="refs">
+    <li id="fn1">〔1〕<a class="fn-back" href="#r1-1" aria-label="回到正文">↩</a>Berelson, B. Content Analysis in Communication Research[M]. Glencoe, IL: Free Press, 1952.</li>
+    <li id="fn2">〔2〕<a class="fn-back" href="#r2-1" aria-label="回到正文">↩</a>Krippendorff, K. Content Analysis: An Introduction to Its Methodology[M]. 2nd ed. Thousand Oaks, CA: Sage, 2004.</li>
+    <li id="fn3">〔3〕<a class="fn-back" href="#r3-1" aria-label="回到正文">↩</a>Neuendorf, K. A. The Content Analysis Guidebook[M]. 2nd ed. Thousand Oaks, CA: Sage, 2017.</li>
+    <li id="fn4">〔4〕<a class="fn-back" href="#r4-1" aria-label="回到正文">↩</a>Tausczik, Y. R., Pennebaker, J. W. The psychological meaning of words: LIWC and computerized text analysis methods[J]. Journal of Language and Social Psychology, 2010, 29(1): 24-54. DOI: 10.1177/0261927X09351676.</li>
+    <li id="fn5">〔5〕<a class="fn-back" href="#r5-1" aria-label="回到正文">↩</a>Pang, B., Lee, L. Opinion mining and sentiment analysis[J]. Foundations and Trends in Information Retrieval, 2008, 2(1-2): 1-135. DOI: 10.1561/1500000011.</li>
+    <li id="fn6">〔6〕<a class="fn-back" href="#r6-1" aria-label="回到正文">↩</a>Grimmer, J., Stewart, B. M. Text as data: The promise and pitfalls of automatic content analysis methods for political texts[J]. Political Analysis, 2013, 21(3): 267-297. DOI: 10.1093/pan/mps028.</li>
+    <li id="fn7">〔7〕<a class="fn-back" href="#r7-1" aria-label="回到正文">↩</a>Blei, D. M., Ng, A. Y., Jordan, M. I. Latent Dirichlet allocation[J]. Journal of Machine Learning Research, 2003, 3: 993-1022.</li>
+    <li id="fn8">〔8〕<a class="fn-back" href="#r8-1" aria-label="回到正文">↩</a>Chang, J., Boyd-Graber, J., Gerrish, S., Wang, C., Blei, D. M. Reading tea leaves: How humans interpret topic models[C]//Advances in Neural Information Processing Systems 22. 2009: 288-296.</li>
+    <li id="fn9">〔9〕<a class="fn-back" href="#r9-1" aria-label="回到正文">↩</a>Roberts, M. E., Stewart, B. M., Tingley, D. stm: An R package for structural topic models[J]. Journal of Statistical Software, 2019, 91(2): 1-40. DOI: 10.18637/jss.v091.i02.</li>
+    <li id="fn10">〔10〕<a class="fn-back" href="#r10-1" aria-label="回到正文">↩</a>Denny, M. J., Spirling, A. Text preprocessing for unsupervised learning: Why it matters, when it misleads, and what to do about it[J]. Political Analysis, 2018, 26(2): 168-189. DOI: 10.1017/pan.2017.44.</li>
+    <li id="fn11">〔11〕<a class="fn-back" href="#r11-1" aria-label="回到正文">↩</a>Gentzkow, M., Kelly, B., Taddy, M. Text as data[J]. Journal of Economic Literature, 2019, 57(3): 535-574. DOI: 10.1257/jel.20181020.</li>
+    <li id="fn12">〔12〕<a class="fn-back" href="#r12-1" aria-label="回到正文">↩</a>Gilardi, F., Alizadeh, M., Kubli, M. ChatGPT outperforms crowd workers for text-annotation tasks[J]. Proceedings of the National Academy of Sciences, 2023, 120(30): e2305016120. DOI: 10.1073/pnas.2305016120.</li>
+    <li id="fn13">〔13〕<a class="fn-back" href="#r13-1" aria-label="回到正文">↩</a>Ziems, C., Held, W., Shaikh, O., Chen, J., Zhang, Z., Yang, D. Can large language models transform computational social science?[J]. Computational Linguistics, 2024, 50(1): 237-291. DOI: 10.1162/coli_a_00502.</li>
+    <li id="fn14">〔14〕<a class="fn-back" href="#r14-1" aria-label="回到正文">↩</a>Argyle, L. P., Busby, E. C., Fulda, N., Gubler, J. R., Rytting, C., Wingate, D. Out of one, many: Using language models to simulate human samples[J]. Political Analysis, 2023, 31(3): 337-351. DOI: 10.1017/pan.2023.2.</li>
+    <li id="fn15">〔15〕<a class="fn-back" href="#r15-1" aria-label="回到正文">↩</a>Cohen, J. A coefficient of agreement for nominal scales[J]. Educational and Psychological Measurement, 1960, 20(1): 37-46. DOI: 10.1177/001316446002000104.</li>
+    <li id="fn16">〔16〕<a class="fn-back" href="#r16-1" aria-label="回到正文">↩</a>Fleiss, J. L. Measuring nominal scale agreement among many raters[J]. Psychological Bulletin, 1971, 76(5): 378-382. DOI: 10.1037/h0031619.</li>
+    <li id="fn17">〔17〕<a class="fn-back" href="#r17-1" aria-label="回到正文">↩</a>Hayes, A. F., Krippendorff, K. Answering the call for a standard reliability measure for coding data[J]. Communication Methods and Measures, 2007, 1(1): 77-89. DOI: 10.1080/19312450709336664.</li>
+    <li id="fn18">〔18〕<a class="fn-back" href="#r18-1" aria-label="回到正文">↩</a>Landis, J. R., Koch, G. G. The measurement of observer agreement for categorical data[J]. Biometrics, 1977, 33(1): 159-174. DOI: 10.2307/2529310.</li>
+    <li id="fn19">〔19〕<a class="fn-back" href="#r19-1" aria-label="回到正文">↩</a>boyd, d., Crawford, K. Critical questions for big data[J]. Information, Communication & Society, 2012, 15(5): 662-679. DOI: 10.1080/1369118X.2012.678878.</li>
+    <li id="fn20">〔20〕<a class="fn-back" href="#r20-1" aria-label="回到正文">↩</a>王石番. 传播内容分析法：理论与实证[M]. 台北: 幼狮文化事业公司, 1991.</li>
+    <li id="fn21">〔21〕<a class="fn-back" href="#r21-1" aria-label="回到正文">↩</a>柯惠新, 祝建华, 孙江华. 传播统计学[M]. 北京: 北京广播学院出版社, 2003.</li>
+    <li id="fn22">〔22〕<a class="fn-back" href="#r22-1" aria-label="回到正文">↩</a>陈阳. 大众传播学研究方法导论[M]. 北京: 中国人民大学出版社, 2007.</li>
+    <li id="fn23">〔23〕<a class="fn-back" href="#r23-1" aria-label="回到正文">↩</a>祝建华, 黄煜, 张昕之. 对谈计算传播学：起源、理论、方法与研究问题[J]. 传播与社会学刊, 2018(44): 1-24.</li>
+    <li id="fn24">〔24〕<a class="fn-back" href="#r24-1" aria-label="回到正文">↩</a>塔娜. 「计算传播学」的发展路径：概念、数据及研究领域[J]. 新闻与写作, 2020(5): 5-12.</li>
+</ul>
+<p class="refs-note">说明：本文为方法综述与评述，文献信息以 Crossref 与出版社公开题录核对；所引卷期页码以公开版本为准。文中举的例多为说明性例子，不指涉具体研究。</p>
+
+</article>
+</div>
+<script type="application/json" id="term-defs">{"three-layers-of-platform-politics": {"t": "三层判断", "d": "文章把平台与政治的关系拆成三层，按因果排序，作为全文骨架。"}}</script>
+<div class="wrap"><div class="tags-row"><a class="chip chip-cat" href="tags.html#cat-传播学">传播学</a><a class="chip chip-series" href="series.html#学术">学术</a></div><section class="cite-box" id="cite">
+<div class="cite-h">引用本文</div>
+<div class="cite-row"><span class="cite-tag">GB/T 7714</span><p class="cite-t">洛安. 文本怎么变成数据：内容分析的四种做法与三道边界[EB/OL]. 人文札记, 2026. https://renwenzhaji.cn/text-analysis.html.</p></div>
+<div class="cite-row"><span class="cite-tag">APA</span><p class="cite-t">洛安. (2026). 文本怎么变成数据：内容分析的四种做法与三道边界. 人文札记. https://renwenzhaji.cn/text-analysis.html</p></div>
+<p class="cite-meta">引用标识 <a href="text-analysis.html"><code>text-analysis</code></a><span class="cite-sep">·</span>版本 v1.0<span class="cite-sep">·</span>修订 2026.12.25</p>
+<p class="cite-dl">导出到文献管理器：<a href="text-analysis.bib" download>BibTeX</a><span class="cite-sep">·</span><a href="text-analysis.ris" download>RIS（EndNote / Zotero）</a></p>
+</section></div>
+<div class="wrap"><nav class="pn" aria-label="相邻文章"><a href="sampling-representativeness.html"><span class="lab">上一篇</span><span class="t">抽样与代表性：一个样本怎样才算「代表」</span></a><a class="next" href="external-validity.html"><span class="lab">下一篇</span><span class="t">实验室里的世界能推广到哪：实验的外部效度与它的批评</span></a></nav></div>
+<div class="wrap"></div>
+
+<div class="wrap"><section class="related"><div class="sec-head"><h2>读完这篇，接着读这一篇</h2></div><div class="related-grid multi"><a class="rel-card" href="measurement-validity.html"><span class="rel-cat">心理学 · 2026-12</span><span class="rel-title">测量效度：问卷到底测到了什么</span><span class="rel-go">接着读 →</span></a><a class="rel-card" href="causal-inference.html"><span class="rel-cat">社会学 · 2026-12</span><span class="rel-title">因果推断的边界：社会科学中的随机实验与其批评</span><span class="rel-go">接着读 →</span></a><a class="rel-card" href="concept-history.html"><span class="rel-cat">历史学 · 2026-12</span><span class="rel-title">概念史怎么做：三种传统与一条操作路径</span><span class="rel-go">接着读 →</span></a></div></section></div>
+<div class="wrap"><p class="art-sub">每月一封：本月新材料清单，外加一篇导读。<a href="subscribe.html">邮件订阅</a> · <a href="rss.xml">RSS 全文</a></p></div>
+
+<div class="wrap"><p class="art-support">无广告，无付费墙。如果这篇对你有用，<a href="support.html">可以支持本站</a>——金额随意，不换取任何内容。</p></div>
+<div class="wrap"><details class="errata-box"><summary>发现错误？报告给编者</summary><form id="errata-form" data-slug="text-analysis" data-title="文本怎么变成数据：内容分析的四种做法与三道边界"><p class="errata-hint">指出具体位置与错处即可，例如「第 3 节，注〔5〕页码应为 112」。</p><label>错在哪里<textarea name="note" rows="3" maxlength="1000" required></textarea></label><label class="errata-contact">邮箱（可选，便于回复）<input type="email" name="contact" maxlength="80"></label><button type="submit" class="btn">提交</button><p class="errata-msg" role="status"></p></form></details></div>
+<div class="wrap"><section class="comments" id="comments"><div class="sec-head"><h2>想聊两句？</h2></div>
+<p class="cm-note"><b>留言板已开放</b>：<a href="guestbook.html">读者来信</a>（留言先审后发，通过后显示）。<b>投稿</b>走<a href="submit.html">投稿箱</a>，内容只发给编者。</p></section></div>
+</main>
+<footer class="site-foot"><div class="wrap"><div class="foot-grid"><div><p class="foot-word">人文札记</p><p class="foot-tag">一种诚实的阅读 · 无跟踪 · 无广告 · 静态手排</p></div><nav class="foot-nav" aria-label="页脚导航"><div class="foot-col"><details class="fc" open><summary class="foot-lab">栏目</summary><div class="fl"><a href="index.html">首页</a><a href="map.html">阅读地图</a><a href="archive.html">归档</a><a href="catalog.html">索引</a><a href="series.html">专题</a><a href="books.html">书单</a><a href="citations.html">引文</a><a href="readers.html">读本</a><a href="/renwen-zhaji/en/" lang="en" hreflang="en">English</a><a href="concepts.html">词条</a><a href="discuss.html">讨论线</a><a href="verify.html">版本</a><a href="tags.html">按学科</a><a href="about.html">关于</a></div></details></div><div class="foot-col"><details class="fc" open><summary class="foot-lab">互动</summary><div class="fl"><a href="favorites.html">收藏夹</a><a href="history.html">阅读历史</a><a href="submit.html">投稿</a><a href="guestbook.html">读者来信</a><a href="support.html">支持本站</a><a href="privacy.html">隐私说明</a></div></details></div><div class="foot-col"><details class="fc" open><summary class="foot-lab">订阅</summary><div class="fl"><a href="subscribe.html">订阅方式</a><a href="rss.xml">RSS（全文）</a><a href="#" id="offline-btn" role="button">离线下载</a><a href="sitemap.xml">站点地图</a></div></details></div></nav></div><div class="foot-base"><span>© 二〇二六 洛安 · 人文札记</span><span><a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">陕ICP备2026030913号</a> · <a href="https://beian.mps.gov.cn/#/query/webSearch?code=61060202000402" target="_blank" rel="noopener"><img src="beian.png" alt="" width="16" height="17" decoding="async" class="bi">陕公网安备61060202000402号</a></span><span>文章由编者与 AI 协作完成（<a href="about.html">写作方式</a>）</span></div></div></footer>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<div class="overlay" id="search-overlay" role="dialog" aria-modal="true" aria-label="检索文章">
+<div class="overlay-panel"><div class="search-box" role="search"><input id="search-input" type="text" placeholder="检索这本周笔记…" autocomplete="off" aria-label="检索文章"><span class="search-hint" aria-hidden="true"><kbd>Esc</kbd> 关闭 · <kbd>↑↓</kbd> 选择 · <kbd>↵</kbd> 打开</span></div><div class="search-results" id="search-results"></div><div class="sp-foot"><button type="button" id="random-post">随便看一篇</button></div></div></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script defer src="data.js?v=202612271601"></script>
+<script defer src="app.js?v=202612271601"></script>
+</body>
+</html>

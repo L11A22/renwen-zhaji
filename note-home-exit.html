@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,follow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="applicable-device" content="pc,mobile">
+<meta name="color-scheme" content="light dark">
+<title>在首页就走了：用日志看一回读者 · 札记 · 人文札记</title>
+<meta name="description" content="把 30 天的 nginx 日志翻了一遍：374 个真实会话里，七成六的首页会话以首页结束。没有埋点，只看服务器记下的下一跳——以及据此改的四处地方。">
+
+
+<meta name="theme-color" content="#F6F4EF" id="meta-theme">
+<script src="theme-init.js?v=202612271601"></script>
+<link rel="alternate" type="application/rss+xml" title="人文札记 · RSS" href="https://renwenzhaji.cn/rss.xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="canonical" href="https://renwenzhaji.cn/note-home-exit.html">
+<meta property="og:url" content="https://renwenzhaji.cn/note-home-exit.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="在首页就走了：用日志看一回读者 · 札记 · 人文札记">
+<meta property="og:description" content="把 30 天的 nginx 日志翻了一遍：374 个真实会话里，七成六的首页会话以首页结束。没有埋点，只看服务器记下的下一跳——以及据此改的四处地方。">
+<meta property="og:site_name" content="人文札记">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://renwenzhaji.cn/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="在首页就走了：用日志看一回读者 · 札记 · 人文札记">
+<meta name="twitter:image" content="https://renwenzhaji.cn/og-image.png">
+<link rel="stylesheet" href="style.css?v=202612271601">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "在首页就走了：用日志看一回读者", "datePublished": "2026-12-26", "author": {"@type": "Person", "name": "洛安（本人与 AI 协作）"}, "publisher": {"@type": "Organization", "name": "人文札记"}, "mainEntityOfPage": "https://renwenzhaji.cn/note-home-exit.html", "description": "把 30 天的 nginx 日志翻了一遍：374 个真实会话里，七成六的首页会话以首页结束。没有埋点，只看服务器记下的下一跳——以及据此改的四处地方。", "inLanguage": "zh-CN", "articleSection": "札记"}]}</script>
+</head>
+<body class="art" data-page="note" data-slug="home-exit" data-root="">
+<a class="skip" href="#main">跳到正文</a>
+<header class="site-head" id="site-head"><div class="bar wrap"><a class="logo" href="index.html" aria-label="人文札记 · 回到首页"><span class="logo-seal" aria-hidden="true">札</span><span class="logo-text">人文札记</span></a><button class="nav-btn" id="nav-open" type="button" aria-expanded="false" aria-controls="nav" aria-label="打开目录">菜单</button><nav id="nav" aria-label="主导航"><details class="nav-grp" data-on="1"><summary class="on">文章</summary><div class="nav-sub"><a href="archive.html">归档 · 按时间</a><a href="catalog.html">索引 · 按主题</a><a href="map.html">阅读地图</a><a href="timeline.html">时间线</a><a href="notes.html" aria-current="page">札记</a></div></details><a class="nav-link" href="tags.html">学科</a><details class="nav-grp"><summary>专题</summary><div class="nav-sub"><a href="series.html#制度与身份">制度与身份</a><a href="series.html#学科的自我怀疑">学科的自我怀疑</a><a href="series.html#平台与世代">平台与世代</a><a href="series.html#名与实">名与实</a><a href="series.html#学术">学术</a></div></details><details class="nav-grp"><summary>书单</summary><div class="nav-sub"><a href="books.html">书目</a><a href="concepts.html">词条</a><a href="concept-map.html">概念地图</a><a href="citations.html">引文</a><a href="readers.html">读本</a><a href="ebook.html">电子书</a></div></details><details class="nav-grp"><summary>工具</summary><div class="nav-sub"><a href="tools.html">工具首页</a><a href="tool-citation.html">引文格式转换</a><a href="tool-notes.html">注释编号检查</a><a href="tool-punct.html">标点与混排</a><a href="tool-samplesize.html">样本量速算</a><a href="tool-validity.html">效度自查</a><a href="tool-alpha.html">信度 α</a><a href="tool-proposal.html">开题检查表</a><a href="tool-matrix.html">文献矩阵</a><a href="tool-effectsize.html">效应量换算</a><a href="tool-ci.html">置信区间</a><a href="tool-wordcount.html">字数统计</a><a href="tool-ttest.html">t 检验 p 值</a><a href="tool-biblio.html">文献整理</a></div></details><details class="nav-grp"><summary>关于</summary><div class="nav-sub"><a href="about.html">关于本站</a><a href="guide.html">使用指南</a><a href="discuss.html">讨论线</a><a href="policy.html">办刊说明</a><a href="revisions.html">修订记录</a><a href="data.html">数据</a><a href="privacy.html">隐私说明</a></div></details></nav><div class="acts"><button class="pill" id="search-open" type="button" title="快捷键 Ctrl+K 或 /"><span aria-hidden="true">⌕</span>检索<kbd>⌘K</kbd></button><a class="pill en-link" href="/renwen-zhaji/en/" hreflang="en" lang="en" title="English version">EN</a><a class="pill" href="favorites.html" title="收藏夹"><span aria-hidden="true">☆</span><span class="badge num" id="fav-badge" hidden>0</span></a><button class="pill" id="theme-toggle" type="button" aria-label="切换夜间模式">夜间</button></div></div></header>
+
+<main id="main" tabindex="-1">
+<div class="wrap note-wrap"><p class="back"><a class="pill" href="notes.html">← 全部札记</a></p><header class="art-head"><div class="art-meta"><span class="chip chip-series">札记</span><span class="meta-dot">·</span><span class="num">2026.12.26</span><span class="meta-dot">·</span><span class="num">1278 字</span></div><h1>在首页就走了：用日志看一回读者</h1><p class="standfirst">把 30 天的 nginx 日志翻了一遍：374 个真实会话里，七成六的首页会话以首页结束。没有埋点，只看服务器记下的下一跳——以及据此改的四处地方。</p><p class="byline-line">洛安（本人与 AI 协作）</p></header><article class="body"><p>前几天做了一次「下一跳」分析：不看埋点、不加统计脚本，只用服务器 nginx 留下的访问日志，看读者从哪一页进来、下一跳到哪、在哪一页离开。三十天的日志跑下来，最扎眼的一句是：<strong>在首页结束的会话，占了首页会话的七成六</strong>。</p>
+<h2 class="sec-h" id="sec-1"><span class="no">一</span>不用埋点，也有「下一跳」</h2>
+<p>站上没有 Google Analytics，也不打算加。但 nginx 的 access.log 本来就记着时间、IP、路径、状态码、referer、UA。只要按 IP 和 30 分钟的间隔把请求切成「会话」，一个会话里的路径序列就是一次阅读路径。这是最粗糙的埋点，也是最不用惊动读者的那一种。</p>
+<h2 class="sec-h" id="sec-2"><span class="no">二</span>先把数筛出来：10,851 变成 374</h2>
+<p>原始日志过滤后有四万三千多条页面请求、一万零八百多个会话——其中绝大多数是机器。真正能当读者看的只有 374 个会话，筛法有四步：去掉爬虫 UA；同一个会话里连续重复的同一页面只算一次（不去重的话，七百多个「两页」的会话其实是浏览器对同一页的两次请求）；六秒内连发六页以上的，当 PWA 预取丢掉；单页会话只有带站外来源才算数。筛完，多页 181、单页有来源 193。</p>
+<p>样本不大，所以下面只讲方向，不当结论。</p>
+<h2 class="sec-h" id="sec-3"><span class="no">三</span>首页是最大入口，也是最大出口</h2>
+<p>374 个会话里，从首页进来的有 96 个（约四分之一）；以首页结束的有 122 个（近三分之一）。首页一共被访问 161 次，其中 122 次以它收尾。换句话说：<strong>很多人来到首页，看完首页，就走了</strong>。</p>
+<p>首页并不缺内容：上面有「从这三篇开始」、八条阅读路径的卡、札记、最近更新、全部文章。缺的是一个「看完首页之后做什么」。所以我们给首页加了一张订阅卡，位置在札记和最近更新之间——不用滚到最底，也不用进二级页。</p>
+<h2 class="sec-h" id="sec-4"><span class="no">四</span>功能页把读者送回了首页</h2>
+<p>看跳转表，有一串很整齐的「某某页 → 首页」：支持页 11 次、英文首页 8 次、索引页 7 次、投稿箱 7 次、英文文章页 6 次、留言板 5 次。这些页面此前除了页脚，没有任何「下一步」：一个读者看完支持页，唯一能点的就是回首页。</p>
+<p>于是给四类功能页补了去向：支持页底部加「读完做什么」四条（路径、订阅、投稿、留言）；索引、投稿、留言三页各加一行链接。不是让读者多留一秒，而是别让一个已经看完的人无路可走。</p>
+<h2 class="sec-h" id="sec-5"><span class="no">五</span>英文文章页，此前一个推荐都没有</h2>
+<p>中文文章页早就有了「读完这篇，接着读这一篇」和正文中段的同系列提示，英文页没有——只有「返回目录」「中文版」「引用」。英文流量本来就小（约 2%），但连「下一篇」都没有，读完只能回到列表。这次给英文文章页补了三篇 Read next，规则和中文一样：先同系列，再同学科，再按日期。</p>
+<h2 class="sec-h" id="sec-6"><span class="no">六</span>改了什么，以及下次看什么</h2>
+<p>这一轮一共改了四处：首页订阅卡；文章页底部的「这篇用到的工具」（九篇方法类文章各挂两到四个工具）；工具页反向列「这些文章讲到了它」；英文文章页的 Read next。另外，功能页的去向链接也补齐了。</p>
+<p>要看的指标也定好了，一周后重跑同一个脚本：首页的退出率有没有从 76% 降下来；「功能页 → 首页」的次数有没有减少；英文文章页有没有出现「文章 → 文章」的跳转。数字会说话，但也别太当真——样本只有几百个会话，改变可能是噪声。至少有一件事是确定的：在此之前，我们连这些数都不知道。</p></article><p class="art-sub">每月一封：本月新材料清单，外加一篇导读。<a href="subscribe.html">订阅</a> · <a href="rss.xml">RSS</a></p></div>
+</main>
+<footer class="site-foot"><div class="wrap"><div class="foot-grid"><div><p class="foot-word">人文札记</p><p class="foot-tag">一种诚实的阅读 · 无跟踪 · 无广告 · 静态手排</p></div><nav class="foot-nav" aria-label="页脚导航"><div class="foot-col"><details class="fc" open><summary class="foot-lab">栏目</summary><div class="fl"><a href="index.html">首页</a><a href="map.html">阅读地图</a><a href="archive.html">归档</a><a href="catalog.html">索引</a><a href="series.html">专题</a><a href="books.html">书单</a><a href="citations.html">引文</a><a href="readers.html">读本</a><a href="/renwen-zhaji/en/" lang="en" hreflang="en">English</a><a href="concepts.html">词条</a><a href="discuss.html">讨论线</a><a href="verify.html">版本</a><a href="tags.html">按学科</a><a href="about.html">关于</a></div></details></div><div class="foot-col"><details class="fc" open><summary class="foot-lab">互动</summary><div class="fl"><a href="favorites.html">收藏夹</a><a href="history.html">阅读历史</a><a href="submit.html">投稿</a><a href="guestbook.html">读者来信</a><a href="support.html">支持本站</a><a href="privacy.html">隐私说明</a></div></details></div><div class="foot-col"><details class="fc" open><summary class="foot-lab">订阅</summary><div class="fl"><a href="subscribe.html">订阅方式</a><a href="rss.xml">RSS（全文）</a><a href="#" id="offline-btn" role="button">离线下载</a><a href="sitemap.xml">站点地图</a></div></details></div></nav></div><div class="foot-base"><span>© 二〇二六 洛安 · 人文札记</span><span><a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">陕ICP备2026030913号</a> · <a href="https://beian.mps.gov.cn/#/query/webSearch?code=61060202000402" target="_blank" rel="noopener"><img src="beian.png" alt="" width="16" height="17" decoding="async" class="bi">陕公网安备61060202000402号</a></span><span>文章由编者与 AI 协作完成（<a href="about.html">写作方式</a>）</span></div></div></footer>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<div class="overlay" id="search-overlay" role="dialog" aria-modal="true" aria-label="检索文章">
+<div class="overlay-panel"><div class="search-box" role="search"><input id="search-input" type="text" placeholder="检索这本周笔记…" autocomplete="off" aria-label="检索文章"><span class="search-hint" aria-hidden="true"><kbd>Esc</kbd> 关闭 · <kbd>↑↓</kbd> 选择 · <kbd>↵</kbd> 打开</span></div><div class="search-results" id="search-results"></div><div class="sp-foot"><button type="button" id="random-post">随便看一篇</button></div></div></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script defer src="data.js?v=202612271601"></script>
+<script defer src="app.js?v=202612271601"></script>
+</body>
+</html>

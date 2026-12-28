@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#FAFBFC"/>
+  <rect x="36" y="36" width="1528" height="828" fill="none" stroke="#E6E9ED" stroke-width="1.5"/>
+  <text x="96" y="118" font-family="Kaiti SC, STKaiti, Noto Serif CJK SC, SimSun, serif" font-size="24" letter-spacing="8" fill="#8F887B">人文札记·第 30 篇</text>
+  <g transform="rotate(-3 1440 120)"><rect x="1404" y="82" width="84" height="84" rx="8" fill="#A8402A"/><text x="1446" y="143" font-family="Kaiti SC, STKaiti, Noto Serif CJK SC, SimSun, serif" font-size="50" fill="#FFFFFF" text-anchor="middle">札</text></g>
+
+  <text x="150" y="310" font-family="Kaiti SC, STKaiti, Noto Serif CJK SC, SimSun, serif" font-size="78" fill="#1F1B16">原生家庭</text>
+  <text x="150" y="372" font-family="Kaiti SC, STKaiti, Noto Serif CJK SC, SimSun, serif" font-size="30" fill="#6B655C">一个临床概念怎样变成归因工具</text>
+
+  <g>
+    <circle cx="1140" cy="545" r="240" fill="none" stroke="#E6E9ED" stroke-width="1.5"/>
+    <circle cx="1140" cy="545" r="160" fill="none" stroke="#E6E9ED" stroke-width="1.5"/>
+    <circle cx="1140" cy="545" r="86" fill="none" stroke="#E6E9ED" stroke-width="1.5"/>
+    <circle cx="1140" cy="545" r="5" fill="#A8402A"/>
+    <line x1="840" y1="545" x2="890" y2="545" stroke="#E6E9ED" stroke-width="1"/>
+    <line x1="1390" y1="545" x2="1440" y2="545" stroke="#E6E9ED" stroke-width="1"/>
+    <line x1="1140" y1="795" x2="1140" y2="725" stroke="#E6E9ED" stroke-width="1"/>
+    <text x="1110" y="800" font-family="Kaiti SC, STKaiti, Noto Serif CJK SC, SimSun, serif" font-size="18" fill="#B3AA9C" text-anchor="middle" letter-spacing="1">原生家庭 · family of origin · 概念史</text>
+  </g>
+
+  <text x="150" y="822" font-family="Kaiti SC, STKaiti, Noto Serif CJK SC, SimSun, serif" font-size="22" fill="#8F887B" letter-spacing="2">名与实</text>
+</svg>

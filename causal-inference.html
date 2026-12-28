@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta name="robots" content="noindex,follow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="applicable-device" content="pc,mobile">
+<meta name="color-scheme" content="light dark">
+<title>因果推断的边界：社会科学中的随机实验与其批评 · 人文札记</title>
+<meta name="description" content="社会科学近三十年的「实验转向」，把随机对照试验推成了识别因果的黄金标准。本文追问一个更窄的问题：在特定样本内成立的有效性，凭什么可以支撑样本之外的政策判断？">
+
+<meta name="citation_title" content="因果推断的边界：社会科学中的随机实验与其批评"><meta name="citation_author" content="洛安"><meta name="citation_publication_date" content="2026/12/16"><meta name="citation_fulltext_html_url" content="https://renwenzhaji.cn/causal-inference.html"><meta name="citation_abstract_html_url" content="https://renwenzhaji.cn/causal-inference.html"><meta name="citation_language" content="zh-CN"><meta name="citation_journal_title" content="人文札记"><link rel="alternate" hreflang="en" href="https://renwenzhaji.cn/en/causal-inference.html">
+<meta name="theme-color" content="#F6F4EF" id="meta-theme">
+<script src="theme-init.js?v=202612271601"></script>
+<link rel="alternate" type="application/rss+xml" title="人文札记 · RSS" href="https://renwenzhaji.cn/rss.xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="canonical" href="https://renwenzhaji.cn/causal-inference.html">
+<meta property="og:url" content="https://renwenzhaji.cn/causal-inference.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="因果推断的边界：社会科学中的随机实验与其批评 · 人文札记">
+<meta property="og:description" content="社会科学近三十年的「实验转向」，把随机对照试验推成了识别因果的黄金标准。本文追问一个更窄的问题：在特定样本内成立的有效性，凭什么可以支撑样本之外的政策判断？">
+<meta property="og:site_name" content="人文札记">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:image" content="https://renwenzhaji.cn/cover-causal-inference.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta property="og:image:alt" content="因果推断的边界：社会科学中的随机实验与其批评 · 人文札记">
+<meta name="twitter:image" content="https://renwenzhaji.cn/cover-causal-inference.png">
+<link rel="stylesheet" href="style.css?v=202612271601">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@context": "https://schema.org", "@type": "Article", "headline": "因果推断的边界：社会科学中的随机实验与其批评", "datePublished": "2026-12-16", "dateModified": "2026-12-16", "author": {"@type": "Person", "name": "洛安"}, "contributor": {"@type": "Organization", "name": "AI（协助查证与起草）"}, "publisher": {"@type": "Organization", "name": "人文札记"}, "mainEntityOfPage": "https://renwenzhaji.cn/causal-inference.html", "description": "社会科学近三十年的「实验转向」，把随机对照试验推成了识别因果的黄金标准。本文追问一个更窄的问题：在特定样本内成立的有效性，凭什么可以支撑样本之外的政策判断？文章区分识别、解释与外推三步，沿局部平均处理效应、实验点选择偏倚与规模放大后的均衡效应三方面展开，指出把内部效度当作外部效度的保证是最普遍的误读，并提出四项可逐条核对的外推条件。", "image": "https://renwenzhaji.cn/cover-causal-inference.svg", "wordCount": 9787, "inLanguage": "zh-CN", "version": "1.0", "identifier": "https://renwenzhaji.cn/causal-inference", "articleSection": "社会学", "keywords": ["社会学"]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "首页", "item": "https://renwenzhaji.cn/"}, {"@type": "ListItem", "position": 2, "name": "学术", "item": "https://renwenzhaji.cn/series.html#学术"}, {"@type": "ListItem", "position": 3, "name": "因果推断的边界：社会科学中的随机实验与其批评", "item": "https://renwenzhaji.cn/causal-inference.html"}]}]}</script>
+</head>
+<body class="art" data-page="article" data-slug="causal-inference" data-root="">
+<a class="skip" href="#main">跳到正文</a>
+<header class="site-head" id="site-head"><div class="bar wrap"><a class="logo" href="index.html" aria-label="人文札记 · 回到首页"><span class="logo-seal" aria-hidden="true">札</span><span class="logo-text">人文札记</span></a><button class="nav-btn" id="nav-open" type="button" aria-expanded="false" aria-controls="nav" aria-label="打开目录">菜单</button><nav id="nav" aria-label="主导航"><details class="nav-grp"><summary>文章</summary><div class="nav-sub"><a href="archive.html">归档 · 按时间</a><a href="catalog.html">索引 · 按主题</a><a href="map.html">阅读地图</a><a href="timeline.html">时间线</a><a href="notes.html">札记</a></div></details><a class="nav-link" href="tags.html">学科</a><details class="nav-grp"><summary>专题</summary><div class="nav-sub"><a href="series.html#制度与身份">制度与身份</a><a href="series.html#学科的自我怀疑">学科的自我怀疑</a><a href="series.html#平台与世代">平台与世代</a><a href="series.html#名与实">名与实</a><a href="series.html#学术">学术</a></div></details><details class="nav-grp"><summary>书单</summary><div class="nav-sub"><a href="books.html">书目</a><a href="concepts.html">词条</a><a href="concept-map.html">概念地图</a><a href="citations.html">引文</a><a href="readers.html">读本</a><a href="ebook.html">电子书</a></div></details><details class="nav-grp"><summary>工具</summary><div class="nav-sub"><a href="tools.html">工具首页</a><a href="tool-citation.html">引文格式转换</a><a href="tool-notes.html">注释编号检查</a><a href="tool-punct.html">标点与混排</a><a href="tool-samplesize.html">样本量速算</a><a href="tool-validity.html">效度自查</a><a href="tool-alpha.html">信度 α</a><a href="tool-proposal.html">开题检查表</a><a href="tool-matrix.html">文献矩阵</a><a href="tool-effectsize.html">效应量换算</a><a href="tool-ci.html">置信区间</a><a href="tool-wordcount.html">字数统计</a><a href="tool-ttest.html">t 检验 p 值</a><a href="tool-biblio.html">文献整理</a></div></details><details class="nav-grp"><summary>关于</summary><div class="nav-sub"><a href="about.html">关于本站</a><a href="guide.html">使用指南</a><a href="discuss.html">讨论线</a><a href="policy.html">办刊说明</a><a href="revisions.html">修订记录</a><a href="data.html">数据</a><a href="privacy.html">隐私说明</a></div></details></nav><div class="acts"><button class="pill" id="search-open" type="button" title="快捷键 Ctrl+K 或 /"><span aria-hidden="true">⌕</span>检索<kbd>⌘K</kbd></button><a class="pill en-link" href="/renwen-zhaji/en/" hreflang="en" lang="en" title="English version">EN</a><a class="pill" href="favorites.html" title="收藏夹"><span aria-hidden="true">☆</span><span class="badge num" id="fav-badge" hidden>0</span></a><button class="pill" id="theme-toggle" type="button" aria-label="切换夜间模式">夜间</button></div></div></header>
+
+<main id="main" tabindex="-1">
+
+
+<div class="wrap art-hero"><p class="back"><a class="pill" href="index.html">← 返回目录</a></p>
+<figure class="cover cover-hero"><img src="cover-causal-inference.svg" alt="题图插画" width="1600" height="900" fetchpriority="high" decoding="async"></figure>
+<header class="art-head"><div class="art-meta"><a class="chip chip-cat" href="tags.html#cat-社会学">社会学</a><a class="chip chip-series" href="series.html#学术">学术</a><span class="meta-dot">·</span><span class="num">2026.12.16</span><span class="meta-dot">·</span><span class="num rev-mark">修订 2026.12.16</span><span class="meta-dot">·</span><span class="num">9787 字</span></div>
+<h1>因果推断的边界：社会科学中的随机实验与其批评</h1>
+<p class="standfirst">社会科学近三十年的「实验转向」，把随机对照试验推成了识别因果的黄金标准。本文追问一个更窄的问题：在特定样本内成立的有效性，凭什么可以支撑样本之外的政策判断？文章区分识别、解释与外推三步，沿局部平均处理效应、实验点选择偏倚与规模放大后的均衡效应三方面展开，指出把内部效度当作外部效度的保证是最普遍的误读，并提出四项可逐条核对的外推条件。</p>
+<p class="byline"><a class="byline-link" href="author-luoan.html">洛安</a></p></header>
+<div class="toolbar"><button type="button" class="tool-btn" id="fav-btn" data-slug="causal-inference">☆ 收藏</button><button type="button" class="tool-btn" id="share-btn">⧉ 复制链接</button><button type="button" class="tool-btn" id="cite-btn">❞ 复制引用</button><button type="button" class="tool-btn" id="promo-btn">✦ 分享文案</button><button type="button" class="tool-btn" id="print-btn" aria-label="打印或导出 PDF">⎙ 打印</button><a class="tool-btn" href="dual-causal-inference.html">中英对照</a><span class="tool-sep" aria-hidden="true"></span><button type="button" class="tool-btn" id="fs-minus" title="缩小字号" aria-label="缩小字号">A−</button><button type="button" class="tool-btn" id="fs-plus" title="放大字号" aria-label="放大字号">A＋</button></div>
+</div>
+<div class="wrap art-grid">
+<details class="toc-m"><summary>目录 · 8 节</summary><a href="#sec-1"><span class="no">一</span>引言</a><a href="#sec-2"><span class="no">二</span>文献综述</a><a href="#sec-3"><span class="no">三</span>分析框架、概念界定与方法</a><a href="#sec-4"><span class="no">四</span>三类边界</a><a href="#sec-5"><span class="no">五</span>机制、异质性与政策含义</a><a href="#sec-6"><span class="no">六</span>讨论与局限</a><a href="#sec-7"><span class="no">七</span>结论</a><a href="#sec-notes"><span class="no">参考文献</span></a></details><aside class="toc" aria-label="目录"><p class="toc-t">目 录</p><a href="#sec-1"><span class="no">一</span>引言</a><a href="#sec-2"><span class="no">二</span>文献综述</a><a href="#sec-3"><span class="no">三</span>分析框架、概念界定与方法</a><a href="#sec-4"><span class="no">四</span>三类边界</a><a href="#sec-5"><span class="no">五</span>机制、异质性与政策含义</a><a href="#sec-6"><span class="no">六</span>讨论与局限</a><a href="#sec-7"><span class="no">七</span>结论</a><a href="#sec-notes"><span class="no">参考文献</span></a></aside>
+<article class="body">
+<div class="art-key"><p class="ak-lab">三句话</p><ul><li>随机化担保的是样本内的识别，不是样本外的推广——把二者混为一谈，是当前评估研究最普遍的误读。</li><li>实验估计的「局部」不是修辞：无偏的是遵从者的平均效应，而这群人未必是政策想触及的人。</li><li>外推要逐案论证：目标群体、情境变量、干扰与均衡、规模与成本，四条缺一条，结论就该收回「在该样本内有效」。</li></ul></div><details class="abs-m"><summary>摘要</summary><p class="lead paper-abs"><strong>摘要</strong>：【目的】随机对照试验（RCT）近三十年在社会科学中迅速扩散，被一些学者奉为识别因果的「黄金标准」。本文讨论一个被这句口号掩盖的问题：一个在特定地点、特定人群、特定时点上得到的实验估计，凭什么可以支撑超出该情境的政策判断。【方法】以潜在结果框架为基础，把「从实验到政策」拆为识别、解释与外推三个环节；采用规范性的方法评述，检索中英文数据库，逐条核对所引文献的题录与观点归属；并借助流行病学的 PRECIS 思路，把「外部效度」从一句原则操作化为可评估的维度。【结果】其一，随机化保证的是样本内的无偏识别，其估计在部分遵从情形下对应的是局部平均处理效应，即特定分配机制下「遵从者」的效应；其二，实验地点的选择、跨情境的差异、单位之间的溢出，都会使样本外的推论失去依据；其三，即便内部无偏、目标群体吻合，规模放大后的均衡效应与成本约束仍可能使「统计显著」无法翻译为「政策值得」。【结论】把内部效度的成功当作外部效度的保证，是当前评估研究最普遍的误读。本文据此提出目标群体、情境变量、干扰与均衡、规模与成本四项可逐条核对的外推条件，并主张在报告平均效应的同时交代机制、遵从结构与适用边界，供研究设计与政策解读使用。</p><p class="paper-kw"><strong>关键词</strong>：因果推断；随机对照试验；外部效度；局部平均处理效应；政策评估；方法论述评</p></details>
+
+<h2 class="sec-h" id="sec-1"><span class="no">一</span>引言</h2>
+
+<p>长期以来，社会科学定量研究以观测数据的回归分析为主，并在论文里承认「遗漏变量」是无法回避的弱点。围绕如何在非实验数据中逼近因果，中文学界已有相当系统的讨论：有研究梳理内生性问题的来源与应对，把工具变量、倾向值、面板方法、断点回归等列为常见策略，并指出不同策略依赖不同的识别假设<sup class="fn"><a id="r1-1" href="#fn1">〔1〕</a></sup>；也有研究专就倾向值匹配作方法论述评，说明反事实框架如何为观察数据的因果推论提供依据<sup class="fn"><a id="r2-1" href="#fn2">〔2〕</a></sup>；在社会学的整体视野里，因果推断更被视为连接理论命题与经验证据的核心环节<sup class="fn"><a id="r3-1" href="#fn3">〔3〕</a></sup>。这些工作提高了观察研究的规范性，但没有解决一个更根本的问题——观察设计中的因果结论，始终依赖难以检验、也难以完全辩护的识别假设。</p>
+
+<p>改变来自「实验转向」。二十世纪末以来，一批研究者把医学式的随机对照试验搬到贫困、教育与公共卫生现场，用抽签决定谁接受干预、谁不接受，从而在原则上切断选择偏倚。这一方法在发展经济学中被系统化、被写成可复制的操作流程，并迅速扩散到相邻学科<sup class="fn"><a id="r4-1" href="#fn4">〔4〕</a></sup>。2019 年诺贝尔经济学奖授予班纳吉、迪弗洛与克雷默，正是对「以实验方法研究减贫」的确认；中文学界对此有及时评介，既肯定实地实验作为因果识别工具的价值，也指出它同样面临内部效度与外部效度的争议<sup class="fn"><a id="r5-1" href="#fn5">〔5〕</a></sup>。田野实验在中国的传播与本土实践，也已有综述性的梳理<sup class="fn"><a id="r6-1" href="#fn6">〔6〕</a></sup>。</p>
+
+<p>然而，方法论的繁荣带来一种流行的简化：只有随机实验得到的才是可信的因果证据，既然实验内部无偏，结论自然可以推广。本文认为，这句话的前半段大体成立，后半段则是一个未经论证的跳跃。随机化解决的是「在给定样本里，干预是否起了作用」，它并不自动回答「在别处、对别人、放大之后是否仍然有效」。把两件事混为一谈，会让评估研究在政策场景中被过度使用。</p>
+
+<p>本文的增量有三。其一，把「从实验到政策」明确拆成识别、解释、外推三步，指出三者各有不同的证据要求，不能相互替代。其二，把「外推」由一句原则操作化为四项可核对的条件——目标群体、情境变量、干扰与均衡、规模与成本——使「能不能推」成为一个可以逐条讨论、而不是只能表态的问题。其三，把这一分析放回本土语境，说明「先试点、再推广」的治理路径为什么恰恰是外推问题的高发地带，并引入流行病学的 PRECIS 工具，说明「外部效度」并非只能事后懊悔，而可以在设计阶段就被评估。</p>
+
+<p>全文结构如下：第二节梳理随机化传统、部分遵从的识别、自然实验与实地实验浪潮，以及随之而来的三类批评，并指出研究空白；第三节交代分析框架、概念界定与本文方法；第四节分<a class="term-link" href="concepts.html#c-three-layers-of-platform-politics">三层</a>展开识别、样本与规模三类边界，提出四项外推条件；第五节讨论机制、异质性与政策含义；第六节为讨论与局限；第七节结论。</p>
+
+<p>这一讨论并非书斋里的方法之争，而与「循证治理」的兴起直接相关。当决策越来越倚重「证据」，而「证据」又越来越被等同于「随机实验」，外推问题就从学术议题变成了治理议题：一份设计精良但情境特殊的评估，可能被当作普遍规律，进而影响预算与政策的铺开范围<sup class="fn"><a id="r4-2" href="#fn4">〔4〕</a></sup><sup class="fn"><a id="r13-1" href="#fn13">〔13〕</a></sup>。把外推讲清楚，正是为了让「循证」不至于退化为「照搬」。</p>
+
+<h2 class="sec-h" id="sec-2"><span class="no">二</span>文献综述</h2>
+
+<p><strong>（一）随机化传统与潜在结果框架。</strong>随机化的思想可追溯至农业试验。奈曼给出了处理效应的潜在结果表述，把每个单元的两种可能结果之差定义为因果效应，并说明随机分配使处理组与对照组在期望上可比<sup class="fn"><a id="r7-1" href="#fn7">〔7〕</a></sup>；费希尔把随机化确立为实验设计的基本原则，用以构造零假设下的精确检验<sup class="fn"><a id="r8-1" href="#fn8">〔8〕</a></sup>。二者结合，后来被概括为潜在结果框架，或称鲁宾因果模型：因果效应是个体层面两种潜在结果之差，随机化保证估计不因选择而偏<sup class="fn"><a id="r9-1" href="#fn9">〔9〕</a></sup>。这一框架的价值在于，它把「因果」从形而上的争论，转化为一个可以被设计、被估计、被反驳的对象；社会学的因果推断研究很大程度上建立在这一转译之上<sup class="fn"><a id="r3-2" href="#fn3">〔3〕</a></sup>。</p>
+
+<p><strong>（二）部分遵从与局部平均处理效应。</strong>框架的关键扩展，是处理并非人人接受时的识别问题。当一部分人因被分配到处理组而接受处理、被分配到对照组而不接受时，随机化能干净识别的是这部分「遵从者」的平均效应，即局部平均处理效应（LATE）<sup class="fn"><a id="r10-1" href="#fn10">〔10〕</a></sup>。这一「局部」限定是精确的：估计所对应的，是一群在特定机制下表现出特定行为的人。对社会科学而言，这一点尤为重要，因为几乎所有现实项目都存在「有人不参加、有人无论如何都参加」的情形，而最需要帮助的人，往往恰恰是最难被覆盖的那部分。</p>
+
+<p><strong>（三）从实验到自然实验。</strong>在观测数据一侧，识别需要额外假设。拉隆德的经典研究是警示：同一批职业培训样本，实验估计与若干计量方法的估计相差甚远，说明缺乏随机化时，精巧设定未必能复原实验结论<sup class="fn"><a id="r11-1" href="#fn11">〔11〕</a></sup>。此后「自然实验」路线利用制度造成的外生变动逼近随机分配，例如以义务教育法规定的入学年龄、以及出生季度与就学规定的交互，作为受教育年限的工具变量<sup class="fn"><a id="r12-1" href="#fn12">〔12〕</a></sup>。这类设计与 RCT 共享同一目标——找到可信的反事实——但依赖各自不同的识别假设；把它们与实验混为一谈，会掩盖各自的脆弱之处。对社会科学因果推断的整体评述，也反复强调识别假设的可信度而非方法的标签才是关键<sup class="fn"><a id="r13-2" href="#fn13">〔13〕</a></sup>。</p>
+
+<p>还应澄清内部效度的具体含义。内部效度指估计在多大程度上反映了所研究样本中的真实因果效应，其威胁包括随机化执行不彻底、样本流失（attrition）、依从性不足、测量误差与选择性报告等。随机化只消除了「可观测与不可观测混淆」这一类威胁，并不能自动消除其余；一个执行不良的 RCT，其内部效度未必强于一个设计良好的观察研究<sup class="fn"><a id="r9-2" href="#fn9">〔9〕</a></sup><sup class="fn"><a id="r13-3" href="#fn13">〔13〕</a></sup>。因此「随机化即内部有效」本身就是过强的表述：它成立的前提，是随机化被正确执行、且没有严重的流失与污染。</p>
+
+<p><strong>（四）发展经济学的实地实验浪潮。</strong>真正把 RCT 推向政策中心的，是发展经济学的实地实验浪潮。研究者系统整理了在发展中国家开展随机评估的操作流程，把抽签、基线与追踪调查、意向处理分析、功效计算写成可复制的规范<sup class="fn"><a id="r14-1" href="#fn14">〔14〕</a></sup>；这一方法被概括为发展经济学的一种「实验路径」，并在教育与健康的多个议题上产出证据<sup class="fn"><a id="r4-3" href="#fn4">〔4〕</a></sup>。随之出现一批影响政策的结果：例如肯尼亚的驱虫项目研究发现对学生健康与出勤的改善，且因治疗存在溢出，其社会收益大于个体直接效应之加总<sup class="fn"><a id="r15-1" href="#fn15">〔15〕</a></sup>；教育领域的随机评估也积累了关于激励、师资与入学的一系列教训，并提醒人们注意异质性与政治经济约束<sup class="fn"><a id="r16-1" href="#fn16">〔16〕</a></sup>。中文学界对田野实验的介绍，把这些经验与本土实践并置，指出其可迁移性同样需要检验<sup class="fn"><a id="r6-2" href="#fn6">〔6〕</a></sup>。</p>
+
+<p>中文文献对「实验方法如何本土化」也有讨论：一方面介绍国际田野实验的设计、伦理与操作，另一方面提醒中国的治理结构、城乡差异与数据条件与实验发源地不同，直接移植须谨慎<sup class="fn"><a id="r5-2" href="#fn5">〔5〕</a></sup><sup class="fn"><a id="r6-3" href="#fn6">〔6〕</a></sup>。</p>
+
+<p>与内部效度紧密相关的，是「稳定单位处理值假设」。一旦存在溢出，处理组的状态会改变对照组的结果，二者之差就不再是干净的因果效应<sup class="fn"><a id="r15-2" href="#fn15">〔15〕</a></sup>。溢出未必是坏事——若溢出为正，社会收益可能大于个体效应之和；但它确实使「个体层面随机化」与「总体层面效应」之间出现缺口，也提示评估设计必须对溢出作出假设、并在可能时加以测量，而不是默认它不存在<sup class="fn"><a id="r19-1" href="#fn19">〔19〕</a></sup>。</p>
+
+<p><strong>（五）三类批评。</strong>批评几乎与浪潮同时出现，大致可分三类。第一类针对「实验点的选择」：评估往往集中在便于实施、见效较快、治理配合度高的地点，这种选择本身会带来系统性偏倚，使汇总效应被高估<sup class="fn"><a id="r17-1" href="#fn17">〔17〕</a></sup>；跨情境的可移植性因此不能默认为真，而需要逐案论证<sup class="fn"><a id="r18-1" href="#fn18">〔18〕</a></sup>，对大量评估的汇总也显示，同一干预在不同地点的效应差异往往很大<sup class="fn"><a id="r19-2" href="#fn19">〔19〕</a></sup>。第二类更一般，指出随机试验在设计、执行与解读上存在系统困难，包括对因果机制的忽视、对情境依赖的低估，以及把统计估计直接翻译为政策建议时的跳跃<sup class="fn"><a id="r20-1" href="#fn20">〔20〕</a></sup>。第三类直指「黄金标准」这一提法本身：随机化擅长回答「这个干预在这个场合是否有作用」，但它在回答「为什么有作用」「在别处是否有作用」上，并不比其他方法天然更强<sup class="fn"><a id="r21-1" href="#fn21">〔21〕</a></sup>。</p>
+
+<p><strong>（六）研究空白。</strong>把三条线索并置，可以看到争论的真正焦点并不在「要不要随机化」，而在「随机化能担保到哪一步」。既有讨论多停留在前者：或论证随机化的合法性，或罗列其局限，或对某一识别技术（如倾向值匹配<sup class="fn"><a id="r2-2" href="#fn2">〔2〕</a></sup>、工具变量）作专门评述，或对内生性问题作整体梳理<sup class="fn"><a id="r1-2" href="#fn1">〔1〕</a></sup>。较少有工作把「从实验到政策的外推」单独拎出，并把它拆成若干可核对的条件。本文试图填补的正是这一处：不是再论证一遍随机化好不好，而是问，承认它在样本内有效之后，我们还需要什么，才能把这份有效性带出样本。</p>
+
+<aside class="mid-hint"><p class="mh-lab">同一系列 · 学术</p><a class="mh-item" href="external-validity.html"><span class="mh-t">实验室里的世界能推广到哪：实验的外部效度与它的批评</span><span class="mh-c">心理学</span></a><a class="mh-item" href="interview-evidence.html"><span class="mh-t">访谈能证明什么：口述证据的三道关</span><span class="mh-c">社会学</span></a><a class="mh-item" href="text-analysis.html"><span class="mh-t">文本怎么变成数据：内容分析的四种做法与三道边界</span><span class="mh-c">传播学</span></a><p class="mh-more"><a href="series.html#学术">看完整系列 →</a></p></aside><p class="mid-sub">新文章会寄到邮箱。<a href="subscribe.html">订阅</a> · <a href="rss.xml">RSS</a></p><h2 class="sec-h" id="sec-3"><span class="no">三</span>分析框架、概念界定与方法</h2>
+
+<p>本文的分析框架借自潜在结果模型。约定：对个体 i，记其在接受与不接受处理两种情形下的潜在结果为 Y_i(1) 与 Y_i(0)，个体处理效应为二者之差；通常关心的是总体平均处理效应（ATE），即该差值在某个总体上的均值。随机化使处理组与对照组在期望上可比，从而可用两组均值之差无偏估计该总体内的平均效应<sup class="fn"><a id="r9-3" href="#fn9">〔9〕</a></sup>。若关注的是「实际接受处理者」的效应，则对应平均处理效应 on the treated（ATT）；若处理为部分接受、存在遵从与不遵从之分，干净识别的是遵从者的效应，即 LATE<sup class="fn"><a id="r10-2" href="#fn10">〔10〕</a></sup>。区分 ATE、ATT 与 LATE，不是术语游戏，而是回答「这个数字属于谁」的前提。</p>
+
+<p>除潜在结果外，本文还用到两个基础概念。其一是「稳定单位处理值假设」（SUTVA）：任一个体的结果，只取决于自身的处理状态，而不受他人处理状态的影响。其二是「识别假设」与「统计推断」的区别：前者关乎估计量是否在期望上等于目标参数，后者关乎抽样波动与置信区间。随机化解决的主要是识别，它并不能替我们完成外推——外推是一个关于「此情境与彼情境是否足够相似」的判断，本质上是实质性的、而非纯统计的。</p>
+
+<p>据此，本文把「从实验到政策」拆为三步逐一考察：第一步是识别，即样本内的估计是否无偏；第二步是解释，即该估计对应的是谁的效应；第三步是外推，即用于别的总体、别的规模时是否仍成立。本文论点集中在第二、三步，尤其第三步。</p>
+
+<p>就方法而言，本文是一项规范性的方法评述，不引入新的实证数据。文献选取的标准是「对因果识别或外推有直接方法论贡献」，检索对象包括中文数据库（中国知网、万方数据、国家哲学社会科学文献中心）与英文数据库（Web of Science、Crossref），主题词为「因果推断／随机对照试验／外部效度」与「causal inference／randomized controlled trial／external validity」，时间截至 2020 年，并补充近年综述。需要说明的是，本文属选择性评述，并非系统综述：未采用 PRISMA 式的全流程检索与定量合并，未穷尽所有语种与灰色文献；所引文献的题录（作者、年份、卷期、页码、DOI）均经数据库逐条核对，但受付费墙限制，部分英文与中文文献的正文只据摘要与公开版本核对，观点归属以原文摘要与通行转述为准，如有出入以原文为准。</p>
+
+<p>与识别相伴的，是稳健性。任何识别都建立在假设之上：工具变量须满足排他性，断点须在阈值附近可比，匹配须在可观测变量上条件独立。稳健性检验的意义，正是把这些假设摊开、逐一施加压力，看结论是否随之崩塌<sup class="fn"><a id="r13-4" href="#fn13">〔13〕</a></sup>。一个只报主结果、不报敏感性分析的实验或准实验，其可信度应被打折；反之，主动报告「在什么假设下结论会变」的研究，反而更值得信任。就此而言，方法与结果同样需要被「交代清楚」，这是本文主张在报告环节多写一层的第一处落点。</p>
+
+<h2 class="sec-h" id="sec-4"><span class="no">四</span>三类边界</h2>
+
+<p><strong>（一）识别不等于解释。</strong>随机化保证样本内的无偏，但无偏的是「某个平均」，而这个平均属于谁，取决于谁实际接受了处理。LATE 的表述提醒，估计刻画的是遵从者这一子群体<sup class="fn"><a id="r10-3" href="#fn10">〔10〕</a></sup>。当处理可选、当一部分人无论如何都会接受、另一部分人无论如何都不接受时，实验估计并不等于全样本平均效应。把它写成「项目对所有人有效」，在解释上已经越界。这一问题在实践中并非细枝末节：若最需要帮助的人恰是不遵从者，则估计所对应的群体，与政策想触及的群体，可能恰好错开；于是「有效」的结论，可能只是对「本就会受益的人」有效。要避免这一误读，报告时应同时交代遵从率与遵从者的构成，而不仅给出一个平均数字。</p>
+
+<p>可以用一个简化的例子说明这一区别。设样本 100 人，其中 20 人无论是否被分配到处理组都会参加（always-takers），20 人无论如何都不参加（never-takers），其余 60 人为遵从者。随机分配后，处理组中实际接受处理的既有遵从者也可能有 always-takers，对照组中则有遵从者与 never-takers。实验估计所对应的，主要是这 60 名遵从者的平均效应，而非全部 100 人的平均效应。若政策关心的是「全面推行后全体人口会怎样」，那么 LATE 可能系统性偏离 ATE，偏离的方向与幅度，取决于 always-takers、never-takers 的效应大小与占比。把 LATE 直接等同于「全民效应」，在数字上就会失真。</p>
+
+<p><strong>（二）样本不等于总体。</strong>实验在哪做、对谁做，本身是一个选择。若评估倾向于在被认为「最可能见效」、治理配合度高的地点开展，汇总起来的效应就会有系统性的高估<sup class="fn"><a id="r17-2" href="#fn17">〔17〕</a></sup>；跨情境的移植也不能默认为真，同一干预在不同地点的效应差异常常很大<sup class="fn"><a id="r19-3" href="#fn19">〔19〕</a></sup>，简单搬运会低估不确定性<sup class="fn"><a id="r18-2" href="#fn18">〔18〕</a></sup>。此外，随机试验通常依赖「单位之间互不干扰」这一假设，而现实中溢出随处可见：驱虫项目里，对照组儿童的感染率会因邻近地区或同校儿童的治疗而下降，于是直接效应的估计与总体效应之间出现缺口<sup class="fn"><a id="r15-3" href="#fn15">〔15〕</a></sup>。溢出使「干净」的对照变得稀缺，也说明个体层面的随机化未必能回答总体层面的问题。当一个项目的收益有相当部分以「外部性」形式出现时，仅按个体效应加总，会系统性地低估或高估社会收益，取决于溢出是正还是负。</p>
+
+<p><strong>（三）显著不等于值得。</strong>即便内部无偏、目标群体也对得上，从「统计显著」到「政策有效」仍隔着一道坎。小规模试验通常无法捕捉规模放大后的均衡效应：当项目覆盖足够多的人，价格、工资与供给随之调整，个体层面的效应在总体层面可能被抵消或放大<sup class="fn"><a id="r20-2" href="#fn20">〔20〕</a></sup>。以劳动市场项目为例，小范围里它只是把少数人从低薪岗位挪到高薪岗位，工资水平不变；一旦覆盖足够多的劳动者，劳动力供给或产品价格就会调整，原本的收益可能被稀释，甚至转嫁给不在评估范围内的第三方。这类问题不是统计技术能修补的，它属于评估设计必须在事前就交代的范围。成本效益同样需要单独论证：一个效应虽小但成本极低的干预，可能比效应较大而昂贵者更值得推广。把「显著为正」直接读作「应当推广」，跳过的是规模、成本与一般均衡这三重考量。</p>
+
+<p>以教育与健康为例，可以看得更清楚。小规模试验里，一项教学干预可能因教师认真、家长配合而见效；一旦推广到师资紧张、家长无暇的地区，同样的干预可能大打折扣——这不是「效应消失」，而是「效应所依赖的情境条件变了」<sup class="fn"><a id="r16-2" href="#fn16">〔16〕</a></sup><sup class="fn"><a id="r19-4" href="#fn19">〔19〕</a></sup>。健康项目亦然：若收益很大一部分来自对周围人的保护（群体免疫式的正溢出），个体层面的平均效应会低估社会收益，反之则可能高估<sup class="fn"><a id="r15-4" href="#fn15">〔15〕</a></sup>。因此判断「值不值得推广」，不能只看那个平均系数，而要看它在目标情境里是否被同样的机制支撑。</p>
+
+<p>这一缝隙在本土语境中尤为具体。过去十余年，随机评估在扶贫、教育、健康等领域积累成果，「先试点、再推广」也是常见治理路径。但试点与推广并非同一种政策：试点多挑选条件较好、执行能力较强的地方，参与者往往自愿；推广则面对异质的地区、被动纳入的人群与放大的成本。若把试点阶段的平均效应直接当作推广后的预期收益，被略去的正是情境变化本身<sup class="fn"><a id="r5-3" href="#fn5">〔5〕</a></sup>。承认这一点，不是否定试点，而是要求把「试点结论如何迁移」当作一个需要独立回答的问题。</p>
+
+<p>综合三层，本文把「能否外推」整理为四条可逐条核对的条件。其一，<b>目标群体条件</b>：目标总体中遵从者的比例与构成，是否与实验样本相近。其二，<b>情境条件</b>：影响效应大小的关键情境变量（基线水平、执行能力、替代选择）在新情境中是否处于可比范围。其三，<b>干扰条件</b>：新情境下的溢出与一般均衡效应，是否会改变个体层面估计的方向或量级。其四，<b>规模与成本条件</b>：放大后的执行成本、覆盖效率与财政可持续性是否得到单独评估。四条都成立，外推才有较强依据；四条中有一条明显不成立，结论就应收敛为「在该样本内有效」，而不是「普遍有效」。这四条不是判决书，而是一张体检表：它不代替判断，但让判断有据可依。</p>
+
+<h2 class="sec-h" id="sec-5"><span class="no">五</span>机制、异质性与政策含义</h2>
+
+<p>外推困难的背后，往往是对「机制」的忽视。若一项研究只报告「有效/无效」，而不交代起作用的中介机制，其可移植性最弱——因为我们无从判断，新情境是否具备触发同一机制的条件<sup class="fn"><a id="r22-1" href="#fn22">〔22〕</a></sup>。反之，若研究识别了机制，外推就变成一个有方向的问题：不是笼统地问「在别处是否有效」，而是问「在别处，这条机制是否仍然运转、是否被其他机制抵消」。这也解释了为什么「机制实验」与「政策评估」应当区分：前者关心「为什么」，后者关心「在给定情境下值不值得做」，两者服务不同的问题，不能相互替代<sup class="fn"><a id="r22-2" href="#fn22">〔22〕</a></sup>。</p>
+
+<p>异质性是另一重障碍。同一干预在不同人群、不同强度、不同配套下的效应可以差之千里，这既是生物学意义上的合理，也是社会情境的必然<sup class="fn"><a id="r19-5" href="#fn19">〔19〕</a></sup>。对政策而言，真正有用的往往不是「平均效应是多少」，而是「效应对谁更大、在什么条件下更大」——即效应分布，而非一个点估计。只报告均值而不报告分布，会让决策者误以为「一刀切」是安全的，而实际上最优策略可能是「定向投放」。这也提示，评估设计在事前就应考虑异质性：分层随机、预注册亚组分析，都是把「谁的效应」提前写进设计的办法。</p>
+
+<p>「外部效度」并非无法评估，而是需要合适的工具。流行病学中的 PRECIS 工具提供了一个思路：把试验按「解释性—实效性」排成一条连续谱，从受试者、干预、对照、结局、环境等维度判断一项研究更靠近哪一端，从而判断其结论更适合回答「效力」（efficacy，理想条件下的作用）还是「效果」（effectiveness，真实条件下的作用）<sup class="fn"><a id="r23-1" href="#fn23">〔23〕</a></sup>。把这一思路与本文四项条件并用，可以更自觉地设计评估：如果目标是估计「真实条件下推广后的效果」，就应在设计阶段让受试者、干预执行与环境更接近真实情境，而不是先把条件调到最优、再指望结论自动迁移。这也回应了「黄金标准」之争的实质：没有脱离目标的「金标准」，只有与问题相匹配的设计<sup class="fn"><a id="r21-2" href="#fn21">〔21〕</a></sup>。</p>
+
+<p>对政策读者而言，上述讨论可以压缩为几个追问。当有人递来一份「实验证明有效」的报告，值得问的是：这个效应属于谁？实验点是不是「好学生」？放大之后价格与供给会不会变？成本算进去了吗？机制说得清吗？这些问题不需要读者懂计量，只需要读者愿意把「有效」这个词再拆一层。对研究者而言，对应的义务是：报告时应交代遵从结构、识别假设、机制线索与适用边界，而不只是抛出一个带星号的系数。</p>
+
+<p>成本效益的计算也不只是把效应乘以人数。放大执行会带来新的固定成本、监督成本与机会成本；覆盖面越大，边际成本有时因规模经济而下降，但也可能因稀释执行质量而上升。一项在试点中小有盈余的项目，推广后可能因管理半径过大而由盈转亏。可见「效应显著」与「财政可持续」是两道独立的关，须分别核算<sup class="fn"><a id="r20-3" href="#fn20">〔20〕</a></sup>。</p>
+
+<h2 class="sec-h" id="sec-6"><span class="no">六</span>讨论与局限</h2>
+
+<p>就与既有文献的关系而言，中文学界的方法讨论大致有三类：一类聚焦单一识别技术，如倾向值匹配的述评<sup class="fn"><a id="r2-3" href="#fn2">〔2〕</a></sup>；一类系统梳理内生性问题的应对策略<sup class="fn"><a id="r1-3" href="#fn1">〔1〕</a></sup>；一类对实地实验方法作整体评介<sup class="fn"><a id="r5-4" href="#fn5">〔5〕</a></sup>，或对田野实验的兴起作综述<sup class="fn"><a id="r6-4" href="#fn6">〔6〕</a></sup>。它们或深化了「如何识别」，或评估了「实验方法的得失」，但较少把「从实验到政策的外推」单独拎出、并操作化为可核对的条件。本文的增量即在此：把外推当作独立环节，给出四项条件，并明确它的证据要求不同于识别。这一分工也提示，方法讨论不必都挤在「识别」这一端；当识别技术趋于成熟，瓶颈会转向「识别之后怎么用」。</p>
+
+<p>本文的局限有三。其一，它是选择性评述而非系统综述，未做定量合并，文献以英语主流与发展经济学为主，中文文献仅择要纳入，覆盖有限，可能存在选择偏倚；对定性研究、比较方法与过程追踪的外推问题，本文也未展开，而这些路径在社会科学中同样重要。其二，四项外推条件系作者综合多家批评整理，并非某一现成量表，其完备性与权重仍可讨论；不同学科、不同政策的侧重点会不同，机械套用同样会失真。其三，本文的讨论主要停留在概念与逻辑层面，未提供一个可直接计算的外推「置信度」，这既是本文的克制，也是它的不足——把「能不能推」变成一个可量化的判断，仍有待后续工作。</p>
+
+<p>还应说明一种张力。强调外推之难，容易被误读为「什么都不该推广」，从而滑向一种方法论的虚无主义。本文不持此立场。承认外推需要条件，恰恰是为了让有条件的外推成为可能：把四条条件逐条核对，能在多数情况下给出「可以谨慎推广」「只宜小范围试点」「不宜推广」的分级判断，这比笼统地说「有实验证据」或「实验不可信」都要有用。方法的价值不在于给出一个非黑即白的结论，而在于让判断变得可以被检验、被质疑、被修正。</p>
+
+<p>还有一层张力值得点出：为提升内部效度所做的努力，常常以牺牲外部效度为代价。把条件控制得越严、样本选得越「干净」、执行盯得越紧，估计就越接近理想条件下的效力，却也离真实情境越远<sup class="fn"><a id="r23-2" href="#fn23">〔23〕</a></sup>。这不是说二者不可兼得，而是说它们之间存在需要自觉权衡的取舍。理想的做法，是在同一议题上并行开展「解释性试验」（求效力）与「实效性试验」（求效果），再据以判断推广的前景；只做前者而直接推广，正是本文反复提示的风险所在<sup class="fn"><a id="r20-4" href="#fn20">〔20〕</a></sup>。</p>
+
+<p>把本文放进更大的图景，它与近二十年经济学「可信性革命」的关系是补充而非对立。可信性革命强调用更可信的设计（随机实验、自然实验、断点、双重差分等）替代不可信的识别<sup class="fn"><a id="r13-5" href="#fn13">〔13〕</a></sup>；本文则提醒，可信的识别只回答了「在这个数据里因果是什么」，尚未回答「这个因果在别处值多少」。二者合起来，才构成完整的证据链：先把因果识别清楚，再把外推的条件讲清楚。缺了前者，结论不可信；缺了后者，结论不可用。</p>
+
+<h2 class="sec-h" id="sec-7"><span class="no">七</span>结论</h2>
+
+<p>随机对照试验是社会科学近三十年最重要的方法进展之一，它把「是否有效」从无法证伪的争论，变为可以测量的问题。但方法的力量有明确边界：它担保的是样本内的识别，而不是样本外的推广。把二者混为一谈，会让评估研究在政策场景中被过度使用——用一句「有实验证据」，掩盖了目标群体、情境、干扰与规模这四重不确定性。</p>
+
+<p>因此本文的结论是温和的：不必贬低随机化，也不必把它神化。识别是第一步，解释与外推是另外两步，三者各有各的证据要求，不能相互替代。把每一步的条件写清楚，比笼统地宣布一种方法「更科学」要有用得多。对研究者，这意味着报告时多交代一层；对政策读者，这意味着阅读时多追问一句；对方法本身，这意味着它的成熟不体现在「被奉为金标准」，而体现在「被恰当地使用，并被清楚地知道边界在哪里」。</p>
+
+<p>就本土而言，一套成熟的评估体系至少应包含三件事：一是评估前的「外推设计」——在立项时就设想推广情境、并尽量让试点贴近它；二是评估中的「边界报告」——在平均效应之外，同时报告遵从结构、机制与异质性；三是评估后的「迁移评估」——推广前用本文四条条件做一次体检，而不是等出了问题再归咎于「水土不服」。把这三件事制度化，比多办几个「成功试点」更有长远价值。</p>
+
+<h2 class="sec-h" id="sec-notes"><span class="no">参考文献</span></h2>
+
+<ul class="refs">
+<li id="fn1">〔1〕<a class="fn-back" href="#r1-1" aria-label="回到正文">↩</a>陈云松, 范晓光. 社会学定量分析中的内生性问题：测估社会互动的因果效应研究综述[J]. 社会, 2010, 30(4): 91-117.</li>
+<li id="fn2">〔2〕<a class="fn-back" href="#r2-1" aria-label="回到正文">↩</a>胡安宁. 倾向值匹配与因果推论：方法论述评[J]. 社会学研究, 2012(1): 221-242.</li>
+<li id="fn3">〔3〕<a class="fn-back" href="#r3-1" aria-label="回到正文">↩</a>GANGL M. Causal inference in sociological research[J]. Annual Review of Sociology, 2010, 36(1): 21-47. DOI:10.1146/annurev.soc.012809.102702.</li>
+<li id="fn4">〔4〕<a class="fn-back" href="#r4-1" aria-label="回到正文">↩</a>BANERJEE A V, DUFLO E. The experimental approach to development economics[J]. Annual Review of Economics, 2009, 1(1): 151-178. DOI:10.1146/annurev.economics.050708.143235.</li>
+<li id="fn5">〔5〕<a class="fn-back" href="#r5-1" aria-label="回到正文">↩</a>李宝良, 郭其友. 因果关系的实地实验与新实证发展经济学的贫困治理之道——2019年度诺贝尔经济学奖得主主要经济理论贡献述评[J]. 外国经济与管理, 2019, 41(11): 136-152. DOI:10.16538/j.cnki.fem.20191105.001.</li>
+<li id="fn6">〔6〕<a class="fn-back" href="#r6-1" aria-label="回到正文">↩</a>罗俊, 汪丁丁, 叶航, 等. 走向真实世界的实验经济学——田野实验研究综述[J]. 经济学(季刊), 2015, 14(3): 853-884.</li>
+<li id="fn7">〔7〕<a class="fn-back" href="#r7-1" aria-label="回到正文">↩</a>NEYMAN J. On the application of probability theory to agricultural experiments: essay on principles, section 9[J]. Statistical Science, 1990, 5(4): 465-472. DOI:10.1214/ss/1177012031.</li>
+<li id="fn8">〔8〕<a class="fn-back" href="#r8-1" aria-label="回到正文">↩</a>FISHER R A. The design of experiments[M]. Edinburgh: Oliver and Boyd, 1935.</li>
+<li id="fn9">〔9〕<a class="fn-back" href="#r9-1" aria-label="回到正文">↩</a>RUBIN D B. Estimating causal effects of treatments in randomized and nonrandomized studies[J]. Journal of Educational Psychology, 1974, 66(5): 688-701. DOI:10.1037/h0037350.</li>
+<li id="fn10">〔10〕<a class="fn-back" href="#r10-1" aria-label="回到正文">↩</a>IMBENS G W, ANGRIST J D. Identification and estimation of local average treatment effects[J]. Econometrica, 1994, 62(2): 467-475. DOI:10.2307/2951620.</li>
+<li id="fn11">〔11〕<a class="fn-back" href="#r11-1" aria-label="回到正文">↩</a>LALONDE R J. Evaluating the econometric evaluations of training programs with experimental data[J]. American Economic Review, 1986, 76(4): 604-620.</li>
+<li id="fn12">〔12〕<a class="fn-back" href="#r12-1" aria-label="回到正文">↩</a>ANGRIST J D, KRUEGER A B. Does compulsory school attendance affect schooling and earnings?[J]. The Quarterly Journal of Economics, 1991, 106(4): 979-1014. DOI:10.2307/2937954.</li>
+<li id="fn13">〔13〕<a class="fn-back" href="#r13-1" aria-label="回到正文">↩</a>IMBENS G W. Causal inference in the social sciences[J]. Annual Review of Statistics and Its Application, 2024, 11(1): 123-152. DOI:10.1146/annurev-statistics-033121-114601.</li>
+<li id="fn14">〔14〕<a class="fn-back" href="#r14-1" aria-label="回到正文">↩</a>DUFLO E, GLENNERSTER R, KREMER M. Using randomization in development economics research: a toolkit[M]//Handbook of Development Economics: Volume 4. Amsterdam: Elsevier, 2007: 3895-3962. DOI:10.1016/S1573-4471(07)04061-2.</li>
+<li id="fn15">〔15〕<a class="fn-back" href="#r15-1" aria-label="回到正文">↩</a>MIGUEL E, KREMER M. Worms: identifying impacts on education and health in the presence of treatment externalities[J]. Econometrica, 2004, 72(1): 159-217. DOI:10.1111/j.1468-0262.2004.00481.x.</li>
+<li id="fn16">〔16〕<a class="fn-back" href="#r16-1" aria-label="回到正文">↩</a>KREMER M. Randomized evaluations of educational programs in developing countries: some lessons[J]. American Economic Review, 2003, 93(2): 102-106. DOI:10.1257/000282803321946886.</li>
+<li id="fn17">〔17〕<a class="fn-back" href="#r17-1" aria-label="回到正文">↩</a>ALLCOTT H. Site selection bias in program evaluation[J]. The Quarterly Journal of Economics, 2015, 130(3): 1117-1165. DOI:10.1093/qje/qjv015.</li>
+<li id="fn18">〔18〕<a class="fn-back" href="#r18-1" aria-label="回到正文">↩</a>PRITCHETT L, SANDEFUR J. Learning from experiments when context matters[J]. American Economic Review, 2015, 105(5): 471-475. DOI:10.1257/aer.p20151016.</li>
+<li id="fn19">〔19〕<a class="fn-back" href="#r19-1" aria-label="回到正文">↩</a>VIVALT E. How much can we generalize from impact evaluations?[J]. Journal of the European Economic Association, 2020, 18(6): 3045-3089. DOI:10.1093/jeea/jvaa019.</li>
+<li id="fn20">〔20〕<a class="fn-back" href="#r20-1" aria-label="回到正文">↩</a>DEATON A, CARTWRIGHT N. Understanding and misunderstanding randomized controlled trials[J]. Social Science &amp; Medicine, 2018, 210: 2-21. DOI:10.1016/j.socscimed.2017.12.005.</li>
+<li id="fn21">〔21〕<a class="fn-back" href="#r21-1" aria-label="回到正文">↩</a>CARTWRIGHT N. Are RCTs the gold standard?[J]. BioSocieties, 2007, 2(1): 11-20. DOI:10.1017/S1745855207005029.</li>
+<li id="fn22">〔22〕<a class="fn-back" href="#r22-1" aria-label="回到正文">↩</a>LUDWIG J, KLING J R, MULLAINATHAN S. Mechanism experiments and policy evaluations[J]. Journal of Economic Perspectives, 2011, 25(3): 17-38. DOI:10.1257/jep.25.3.17.</li>
+<li id="fn23">〔23〕<a class="fn-back" href="#r23-1" aria-label="回到正文">↩</a>胡贵平, 胡亚楠, 詹思延. PRECIS研究进展[J]. 中华流行病学杂志, 2016, 37(3): 439-442. DOI:10.3760/cma.j.issn.0254-6450.2016.03.031.</li>
+</ul>
+
+<p class="refs-note">说明：本文为选择性方法评述，非系统综述，未做定量合并。所引文献题录（作者、年份、卷期、页码、DOI）均经数据库逐条核对；受付费墙限制，少数文献正文仅据摘要与公开版本核对，观点归属以原文为准。文中所列四项外推条件系作者综合相关批评整理，并非某一文献的现成清单。参考文献按正文首次引用顺序以〔n〕编码，与 GB/T 7714-2015 顺序编码制对应。</p>
+</article>
+</div>
+<script type="application/json" id="term-defs">{"three-layers-of-platform-politics": {"t": "三层判断", "d": "文章把平台与政治的关系拆成三层，按因果排序，作为全文骨架。"}}</script>
+<div class="wrap"><div class="tags-row"><a class="chip chip-cat" href="tags.html#cat-社会学">社会学</a><a class="chip chip-series" href="series.html#学术">学术</a></div><section class="cite-box" id="cite">
+<div class="cite-h">引用本文</div>
+<div class="cite-row"><span class="cite-tag">GB/T 7714</span><p class="cite-t">洛安. 因果推断的边界：社会科学中的随机实验与其批评[EB/OL]. 人文札记, 2026. https://renwenzhaji.cn/causal-inference.html.</p></div>
+<div class="cite-row"><span class="cite-tag">APA</span><p class="cite-t">洛安. (2026). 因果推断的边界：社会科学中的随机实验与其批评. 人文札记. https://renwenzhaji.cn/causal-inference.html</p></div>
+<p class="cite-meta">引用标识 <a href="causal-inference.html"><code>causal-inference</code></a><span class="cite-sep">·</span>版本 v1.0<span class="cite-sep">·</span>修订 2026.12.16</p>
+<p class="cite-dl">导出到文献管理器：<a href="causal-inference.bib" download>BibTeX</a><span class="cite-sep">·</span><a href="causal-inference.ris" download>RIS（EndNote / Zotero）</a></p>
+</section></div>
+<div class="wrap"><nav class="pn single" aria-label="相邻文章"><a class="next" href="concept-history.html"><span class="lab">下一篇</span><span class="t">概念史怎么做：三种传统与一条操作路径</span></a></nav></div>
+<div class="wrap"></div>
+
+<div class="wrap"><section class="related"><div class="sec-head"><h2>读完这篇，接着读这一篇</h2></div><div class="related-grid multi"><a class="rel-card" href="concept-history.html"><span class="rel-cat">历史学 · 2026-12</span><span class="rel-title">概念史怎么做：三种传统与一条操作路径</span><span class="rel-go">接着读 →</span></a><a class="rel-card" href="external-validity.html"><span class="rel-cat">心理学 · 2026-12</span><span class="rel-title">实验室里的世界能推广到哪：实验的外部效度与它的批评</span><span class="rel-go">接着读 →</span></a><a class="rel-card" href="sampling-representativeness.html"><span class="rel-cat">社会学 · 2026-12</span><span class="rel-title">抽样与代表性：一个样本怎样才算「代表」</span><span class="rel-go">接着读 →</span></a></div></section></div>
+<div class="wrap"><p class="art-sub">每月一封：本月新材料清单，外加一篇导读。<a href="subscribe.html">邮件订阅</a> · <a href="rss.xml">RSS 全文</a></p></div>
+<div class="wrap"><section class="tool-rel"><h2>这篇用到的工具</h2><ul class="tool-rel-list"><li><a href="tool-ttest.html">t 检验 p 值速算</a></li><li><a href="tool-effectsize.html">效应量换算</a></li><li><a href="tool-samplesize.html">样本量速算</a></li><li><a href="tool-ci.html">置信区间速算</a></li></ul><p class="tool-rel-note">都在浏览器里算，不上传内容。全部 12 个 → <a href="tools.html">工具</a></p></section></div>
+<div class="wrap"><p class="art-support">无广告，无付费墙。如果这篇对你有用，<a href="support.html">可以支持本站</a>——金额随意，不换取任何内容。</p></div>
+<div class="wrap"><details class="errata-box"><summary>发现错误？报告给编者</summary><form id="errata-form" data-slug="causal-inference" data-title="因果推断的边界：社会科学中的随机实验与其批评"><p class="errata-hint">指出具体位置与错处即可，例如「第 3 节，注〔5〕页码应为 112」。</p><label>错在哪里<textarea name="note" rows="3" maxlength="1000" required></textarea></label><label class="errata-contact">邮箱（可选，便于回复）<input type="email" name="contact" maxlength="80"></label><button type="submit" class="btn">提交</button><p class="errata-msg" role="status"></p></form></details></div>
+<div class="wrap"><section class="comments" id="comments"><div class="sec-head"><h2>想聊两句？</h2></div>
+<p class="cm-note"><b>留言板已开放</b>：<a href="guestbook.html">读者来信</a>（留言先审后发，通过后显示）。<b>投稿</b>走<a href="submit.html">投稿箱</a>，内容只发给编者。</p></section></div>
+</main>
+<footer class="site-foot"><div class="wrap"><div class="foot-grid"><div><p class="foot-word">人文札记</p><p class="foot-tag">一种诚实的阅读 · 无跟踪 · 无广告 · 静态手排</p></div><nav class="foot-nav" aria-label="页脚导航"><div class="foot-col"><details class="fc" open><summary class="foot-lab">栏目</summary><div class="fl"><a href="index.html">首页</a><a href="map.html">阅读地图</a><a href="archive.html">归档</a><a href="catalog.html">索引</a><a href="series.html">专题</a><a href="books.html">书单</a><a href="citations.html">引文</a><a href="readers.html">读本</a><a href="/renwen-zhaji/en/" lang="en" hreflang="en">English</a><a href="concepts.html">词条</a><a href="discuss.html">讨论线</a><a href="verify.html">版本</a><a href="tags.html">按学科</a><a href="about.html">关于</a></div></details></div><div class="foot-col"><details class="fc" open><summary class="foot-lab">互动</summary><div class="fl"><a href="favorites.html">收藏夹</a><a href="history.html">阅读历史</a><a href="submit.html">投稿</a><a href="guestbook.html">读者来信</a><a href="support.html">支持本站</a><a href="privacy.html">隐私说明</a></div></details></div><div class="foot-col"><details class="fc" open><summary class="foot-lab">订阅</summary><div class="fl"><a href="subscribe.html">订阅方式</a><a href="rss.xml">RSS（全文）</a><a href="#" id="offline-btn" role="button">离线下载</a><a href="sitemap.xml">站点地图</a></div></details></div></nav></div><div class="foot-base"><span>© 二〇二六 洛安 · 人文札记</span><span><a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">陕ICP备2026030913号</a> · <a href="https://beian.mps.gov.cn/#/query/webSearch?code=61060202000402" target="_blank" rel="noopener"><img src="beian.png" alt="" width="16" height="17" decoding="async" class="bi">陕公网安备61060202000402号</a></span><span>文章由编者与 AI 协作完成（<a href="about.html">写作方式</a>）</span></div></div></footer>
+<div class="progress" id="progress" aria-hidden="true"></div>
+<div class="overlay" id="search-overlay" role="dialog" aria-modal="true" aria-label="检索文章">
+<div class="overlay-panel"><div class="search-box" role="search"><input id="search-input" type="text" placeholder="检索这本周笔记…" autocomplete="off" aria-label="检索文章"><span class="search-hint" aria-hidden="true"><kbd>Esc</kbd> 关闭 · <kbd>↑↓</kbd> 选择 · <kbd>↵</kbd> 打开</span></div><div class="search-results" id="search-results"></div><div class="sp-foot"><button type="button" id="random-post">随便看一篇</button></div></div></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script defer src="data.js?v=202612271601"></script>
+<script defer src="app.js?v=202612271601"></script>
+</body>
+</html>
