@@ -618,7 +618,7 @@ if(overlay&&w.SITE){
     if(!res.length){
       sel=0;
       var sg=[];for(var gi=0;gi<INDEX.length;gi++){if(INDEX[gi].type==="concept"){sg.push(String(INDEX[gi].title).replace(/^词条[：:]\s*/,""));}if(sg.length>=4)break;}
-      sResults.innerHTML='<p class="search-empty">没有找到与「'+esc(q)+'」相关的内容。换个更短的关键词，或试试 '+sg.map(function(wd){return '<button type="button" data-word="'+esc(wd)+'">'+esc(wd)+'</button>';}).join("、")+'。</p>';
+      sResults.innerHTML='<p class="search-empty">没有找到与「'+esc(q)+'」相关的内容。换个更短的关键词，或试试 '+sg.map(function(wd){return '<button type="button" data-word="'+esc(wd)+'">'+esc(wd)+'</button>';}).join("、")+'。也可以去 <a href="map.html">阅读地图</a>、<a href="tags.html">按学科找</a>。</p>';
       return;
     }
     sel=0;
