@@ -660,11 +660,10 @@ if(overlay&&w.SITE){
     var t=$("#search-open");
     if(t&&t.focus)try{t.focus({preventScroll:true});}catch(e){t.focus();}
   };
-  var so=$("#search-open");
-  if(so){
+  $$(".js-search-open").forEach(function(so){
     ["mouseenter","touchstart","focus"].forEach(function(ev){so.addEventListener(ev,ensureText,{passive:true});});
-    so.addEventListener("click",openSearch);
-  }
+    so.addEventListener("click",function(e){ if(e&&e.preventDefault) e.preventDefault(); openSearch(); });
+  });
   overlay.addEventListener("click",function(e){if(e.target===overlay)closeSearch();});
   d.addEventListener("keydown",function(e){
     if(e.key==="Escape"&&overlay.classList.contains("open")){closeSearch();return;}
