@@ -1,7 +1,37 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/">
 <channel><title>人文札记</title><link>https://renwenzhaji.cn/</link><description>中文社会科学网站</description>
-<language>zh-CN</language><lastBuildDate>Thu, 31 Dec 2026 18:24:35 +0800</lastBuildDate><item><title>民主的倒退：制度怎样一点一点被拆</title><link>https://renwenzhaji.cn/democratic-backsliding.html</link>
+<language>zh-CN</language><lastBuildDate>Thu, 31 Dec 2026 18:28:24 +0800</lastBuildDate><item><title>跨年：一年是怎么被结算的</title><link>https://renwenzhaji.cn/note-year-close.html</link>
+<guid isPermaLink="true">https://renwenzhaji.cn/note-year-close.html</guid>
+<dc:creator>洛安</dc:creator><category>札记</category>
+<pubDate>Thu, 31 Dec 2026 09:00:00 +0800</pubDate>
+<description><![CDATA[零点是一刀，可这一刀是账定的：《会计法》第十一条、《预算法》第十八条都把 1 月 1 日到 12 月 31 日写进了法律。跨年不是时间的事，是账的事。]]></description>
+<content:encoded><![CDATA[<p>2026 年 12 月 31 日 23 点 59 分 59 秒，与 2027 年 1 月 1 日 0 点 0 分 0 秒，只差一秒。这一秒是人为切的——切在哪儿，历史上争过，现在写在法里。</p>
+
+<h2 class="sec-h" id="sec-1"><span class="no">一</span>零点这个切口</h2>
+<p>公元纪年不是自古就有的。1949 年 9 月 27 日，中国人民政治协商会议第一届全体会议通过关于纪年的决议：<strong>「中华人民共和国的纪年采用公元。今年为一九四九年。」</strong>从那天起，中国的「今年」才和外面同一本历。</p>
+<p>连跨年本身也不是「一刻」：时区从 UTC−12 到 UTC+14，最早的岛先跨，最晚的地方要等约 26 小时之后才跨。所谓跨年，其实是一场持续近一整天的接力。</p>
+<p>但「一年」的起点并不止一个。农历年从正月初一算起，学年从九月算起；企业有会计年度，政府有预算年度，统计有统计年，学校有学期。跨年这一晚之所以被当成一个「关口」，是因为大部分账——写给国家的、写给股东的、写给自己看的——都要求在这一天结完。</p>
+
+<h2 class="sec-h" id="sec-2"><span class="no">二</span>两个写进法律的年度</h2>
+<p>《中华人民共和国会计法》第十一条写得很直：<strong>「会计年度自公历 1 月 1 日起至 12 月 31 日止。」</strong>《中华人民共和国预算法》第十八条也是同一句：<strong>「预算年度自公历一月一日起，至十二月三十一日止。」</strong>一句话，把全国账本对齐到同一把尺。</p>
+<p>为什么非得统一？2018 年有人向政协提「引入灵活会计年度」的提案，财政部答复（财会函〔2018〕3 号）说：我国现行《会计法》规定，会计年度自公历 1 月 1 日起至 12 月 31 日止；我国会计年度采用统一的公历年度，既是分期反映单位财务状况和经营成果的需要，也为了与其他年度口径相接。换句话说：把年口统一，是为了让账能比。</p>
+
+<h2 class="sec-h" id="sec-3"><span class="no">三</span>一年里其实有好几个「年」</h2>
+<p>学年的口不在 1 月 1 日：九月开学，次年暑假结束，一份学籍要跨两个公历年。企业的账要「年结」——年报、审计、所得税清缴，都压在年度终了之后的几个月里。政府这边，每年三月开两会听上一年的预算执行报告，六月听审计工作报告；上一年的账，要到下一年中才审完。</p>
+<p>统计的年更晚：国家统计局通常到次年 1 月中旬才公布上一年国内生产总值的初步折算；企业的所得税，按规定是年度终了之日起五个月内汇算清缴；上市公司的年度报告，最晚也要到次年 4 月底。一份「2026 年」的数字，往往要到 2027 年中才定格。</p>
+<p>所以「跨年」这个词本身就有意思：它说的不是时间，而是几本账的交接。</p>
+
+<h2 class="sec-h" id="sec-4"><span class="no">四</span>年底为什么急</h2>
+<p>2014 年 11 月 27 日，新华社发了一篇《四问年底 4 万亿财政支出预算》：前 10 个月，全国各级财政支出 11.35 万亿元，距完成全年预算还差 26%；年末最后两个月近 4 万亿元支出预算，其中由地方政府财政支配的有 3.4 万亿元。报道直接追问：这是不是要「突击花钱」？</p>
+<p>财政部当时回应：「年底突击乱花钱将面临审计监督。」到了 2024 年 8 月，《第一财经》总结各省公布的 2023 年度审计报告，仍点名「突击花钱」「超标准花钱」。十年过去，这个词还在。</p>
+<p>为什么？因为「年度」不只是记账单位，还是考核单位。进度、结余、拨款、清缴，全都挂在 12 月 31 日这个点上。只要考核是按年算的，年底就会有「赶」。</p>
+
+<h2 class="sec-h" id="sec-5"><span class="no">五</span>结语：这一夜是账的换页</h2>
+<p>一个网站也过年结。<a href="year-2026.html">《2026 年终总结》</a>写的就是本站这本账：68 篇文章、244,175 字、760 条注释、527 次真实阅读。数字不大，但都是实的。</p>
+<p>跨年这一夜，外面真正发生的不是「时间换了」，是几本账一起翻了页：会计年度、预算年度、学年、统计年，都从这一页翻到下一页。零点是一刀——切这一刀的手，从来不在钟里，在法里。</p>
+
+<p class="refs-note">出处：《中华人民共和国会计法》第十一条；《中华人民共和国预算法》第十八条；《关于国都、纪年、国歌、国旗的决议》（1949 年 9 月 27 日）；财会函〔2018〕3 号（财政部答复政协提案）；新华社〈四问年底 4 万亿财政支出预算〉（2014-11-27）及〈年底突击乱花钱将面临审计监督〉（2014-11-28）；《第一财经》〈「突击花钱」、超标准花钱，地方过紧日子面临挑战〉（2024-08-14）。</p>]]></content:encoded></item><item><title>民主的倒退：制度怎样一点一点被拆</title><link>https://renwenzhaji.cn/democratic-backsliding.html</link>
 <guid isPermaLink="true">https://renwenzhaji.cn/democratic-backsliding.html</guid>
 <dc:creator>闻枢</dc:creator><category>政治学</category>
 <pubDate>Thu, 31 Dec 2026 09:00:00 +0800</pubDate>
