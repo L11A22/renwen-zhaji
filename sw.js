@@ -5,7 +5,7 @@
               未命中走网络并写入缓存；网络失败时才用 ignoreSearch 兜底（离线可用优先）
    每次发布 build.py 会自动把版本号 +1
 */
-var CACHE="rwzj-v474";
+var CACHE="rwzj-v475";
 var CORE=["./","./index.html","./style.css","./app.js","./data.js","./manifest.webmanifest","./icon.svg"];
 
 self.addEventListener("install",function(e){
