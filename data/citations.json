@@ -1,8 +1,17 @@
 {
  "site": "https://renwenzhaji.cn",
  "license": "CC BY-NC-SA 4.0",
- "generated": "2026-12-28",
+ "generated": "2026-12-31",
  "articles": [
+  {
+   "slug": "id-number",
+   "title": "一串数字：身份证号是怎么编的",
+   "author": "洛安",
+   "date": "2026.12.31",
+   "cat": "法学",
+   "series": "制度与身份",
+   "url": "https://renwenzhaji.cn/id-number.html"
+  },
   {
    "slug": "mean-vs-median",
    "title": "平均数与中位数：两个数之间站着谁",
@@ -599,6 +608,78 @@
   }
  ],
  "citations": [
+  {
+   "article_slug": "id-number",
+   "article_title": "一串数字：身份证号是怎么编的",
+   "no": 1,
+   "text": "〔1〕国家技术监督局. 中华人民共和国国家标准 公民身份号码（GB 11643-1999）[S]. 1999-01-19发布, 1999-07-01实施.",
+   "doi": "",
+   "url": ""
+  },
+  {
+   "article_slug": "id-number",
+   "article_title": "一串数字：身份证号是怎么编的",
+   "no": 2,
+   "text": "〔2〕公安部. 关于认真做好公民身份号码编制工作的通知（公通字〔1999〕69号）[Z]. 1999-09-07.",
+   "doi": "",
+   "url": ""
+  },
+  {
+   "article_slug": "id-number",
+   "article_title": "一串数字：身份证号是怎么编的",
+   "no": 3,
+   "text": "〔3〕科普中国网（中国科协）. 为什么身份证编号中会出现“X”[EB/OL]. 2018-09-06. https://www.kepuchina.cn/2016zt/100000whys/02/201809/t20180906_700851.shtml.",
+   "doi": "",
+   "url": "https://www.kepuchina.cn/2016zt/100000whys/02/201809/t20180906_700851.shtml"
+  },
+  {
+   "article_slug": "id-number",
+   "article_title": "一串数字：身份证号是怎么编的",
+   "no": 4,
+   "text": "〔4〕国务院. 国务院关于实行公民身份号码制度的决定[Z]. 1999-08-26.",
+   "doi": "",
+   "url": ""
+  },
+  {
+   "article_slug": "id-number",
+   "article_title": "一串数字：身份证号是怎么编的",
+   "no": 5,
+   "text": "〔5〕全国人民代表大会常务委员会. 中华人民共和国居民身份证法[Z]. 2003-06-28通过, 主席令第四号公布, 2004-01-01施行; 2011-10-29修正.",
+   "doi": "",
+   "url": ""
+  },
+  {
+   "article_slug": "id-number",
+   "article_title": "一串数字：身份证号是怎么编的",
+   "no": 6,
+   "text": "〔6〕中国新闻网. 鲍遂献: 身份证号码是唯一的不变的 不允许重号[EB/OL]. 2006-03-16. http://www.chinanews.com.cn/news/2006/2006-03-16/8/703959.shtml.",
+   "doi": "",
+   "url": "http://www.chinanews.com.cn/news/2006/2006-03-16/8/703959.shtml"
+  },
+  {
+   "article_slug": "id-number",
+   "article_title": "一串数字：身份证号是怎么编的",
+   "no": 7,
+   "text": "〔7〕上海市民政局. 身份证号码的前六位数字是什么意思? 和行政区划有关吗?[EB/OL]. 2023-02-19. https://mzj.sh.gov.cn/2023bsmz/20230219/277963d83d3f4c5e9917bba2db29ce99.html.",
+   "doi": "",
+   "url": "https://mzj.sh.gov.cn/2023bsmz/20230219/277963d83d3f4c5e9917bba2db29ce99.html"
+  },
+  {
+   "article_slug": "id-number",
+   "article_title": "一串数字：身份证号是怎么编的",
+   "no": 8,
+   "text": "〔8〕中央广播电视台新闻. 关于《行政区划代码管理办法》的报道[EB/OL]. 2025-07-09; 民政部令第79号《行政区划代码管理办法》, 2025-06-30公布, 2025-09-01施行.",
+   "doi": "",
+   "url": ""
+  },
+  {
+   "article_slug": "id-number",
+   "article_title": "一串数字：身份证号是怎么编的",
+   "no": 9,
+   "text": "〔9〕上海证券报. 公安部就身份证号码重号问题的答复[EB/OL]. 2006-10-20.",
+   "doi": "",
+   "url": ""
+  },
   {
    "article_slug": "mean-vs-median",
    "article_title": "平均数与中位数：两个数之间站着谁",
